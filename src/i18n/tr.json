@@ -8,7 +8,9 @@
     "download": "İndir",
     "install": "Kurulum",
     "faq": "SSS",
-    "language": "Dil"
+    "language": "Dil",
+    "admin": "Yönetim",
+    "backToSite": "Siteye dön"
   },
   "hero": {
     "eyebrow": "macOS ve Windows için ücretsiz",
@@ -19,7 +21,8 @@
     "download": "Uygulamayı indir",
     "otherPlatforms": "Diğer platformlar",
     "version": "Sürüm {version}",
-    "screenshotAlt": "fut-browser ızgara görünümü: dört bağımsız tarayıcı profili yan yana"
+    "screenshotAlt": "fut-browser ızgara görünümü: dört bağımsız tarayıcı profili yan yana",
+    "freeMembership": "Ücretsiz üyelik"
   },
   "features": {
     "title": "Çok hesapla çalışmak için tasarlandı",
@@ -55,13 +58,13 @@
       },
       "privacy": {
         "title": "Verilerin sende kalır",
-        "text": "Hesap yok, reklam yok, analiz ya da telemetri yok. Profiller ve oturumlar yalnızca senin bilgisayarında saklanır."
+        "text": "Uygulamada reklam ya da analiz yok. Profillerin, oturumların ve parolaların yalnızca senin bilgisayarında saklanır."
       }
     }
   },
   "download": {
     "title": "fut-browser'ı indir",
-    "subtitle": "Ücretsiz. Kayıt gerektirmez.",
+    "subtitle": "Ücretsiz. Google hesabınla giriş yapıp hemen indir.",
     "recommended": "Senin sistemin",
     "mac": {
       "name": "macOS",
@@ -75,8 +78,11 @@
       "requirement": "Windows 10 (1809) veya üzeri",
       "button": "Windows için indir (.exe)"
     },
-    "allReleases": "Tüm sürümler ve SHA-256 sağlama toplamları",
-    "updated": "Son sürüm {version} · {date}"
+    "updated": "Son sürüm {version} · {date}",
+    "loginFirst": "İndirmek için giriş yap",
+    "preparing": "Hazırlanıyor…",
+    "errorAuth": "Oturumun sona erdi. Lütfen tekrar giriş yap.",
+    "errorFailed": "Dosya şu an hazırlanamadı. Lütfen biraz sonra tekrar dene."
   },
   "install": {
     "title": "Kurulum",
@@ -109,11 +115,15 @@
     "items": [
       {
         "q": "fut-browser ücretsiz mi?",
-        "a": "Evet. Uygulama ücretsizdir; hesap açman ya da kayıt olman gerekmez."
+        "a": "Evet. Uygulama da üyelik de ücretsizdir. İndirmek için Google hesabınla giriş yapman yeterli."
+      },
+      {
+        "q": "Neden Google ile giriş gerekiyor?",
+        "a": "Üyelik, kullanıcılarımızı tanımamızı ve önemli güncellemeleri duyurabilmemizi sağlar. Ücret alınmaz ve parolan bize hiç gelmez."
       },
       {
         "q": "Verilerim nerede saklanıyor?",
-        "a": "Profillerin, oturumların, ayarların ve kayıtlı parolaların yalnızca kendi bilgisayarında saklanır. fut-browser kişisel verilerini bize göndermez. Ayrıntılar için Gizlilik Politikası'na bak."
+        "a": "Profillerin, oturumların, ayarların ve kayıtlı parolaların yalnızca kendi bilgisayarında saklanır. Sitede yalnızca Google hesabının adı, e-posta adresi ve profil resmi tutulur. Uygulama güncelleme kontrolü için yalnızca rastgele bir kurulum kimliği, sürüm numarası ve işletim sistemi bilgisini gönderir. Ayrıntılar için Gizlilik Politikası'na bak."
       },
       {
         "q": "Neden güvenlik uyarısı çıkıyor?",
@@ -121,7 +131,7 @@
       },
       {
         "q": "Nasıl güncellerim?",
-        "a": "Uygulama kendini otomatik güncellemez. Yeni sürüm çıktığında bu sayfadan indirip mevcut kurulumun üzerine kurman yeterli; profillerin ve ayarların korunur."
+        "a": "Yeni sürüm çıktığında uygulama sana haber verir. İndirip mevcut kurulumun üzerine kurman yeterli; profillerin ve ayarların korunur. Bazı güncellemeler zorunludur: bu durumda eski sürüm, güncellenene kadar kullanılamaz."
       },
       {
         "q": "Linux sürümü var mı?",
@@ -131,8 +141,53 @@
   },
   "footer": {
     "privacy": "Gizlilik Politikası",
-    "releases": "Sürümler",
     "disclaimer": "fut-browser bağımsız bir projedir; Electronic Arts, Google veya diğer üçüncü taraflarla bağlantılı değildir ve onlar tarafından onaylanmamıştır. Bahsedilen markalar sahiplerine aittir.",
     "rights": "© {year} fut-browser"
+  },
+  "auth": {
+    "title": "Ücretsiz üye ol ve indir",
+    "text": "İndirmek için Google hesabınla giriş yapman yeterli. Üyelik ücretsizdir, form doldurmana gerek yok.",
+    "note": "Yalnızca adın, e-posta adresin ve profil resmin alınır. Parolan bize hiç gelmez.",
+    "login": "Giriş yap",
+    "logout": "Çıkış",
+    "signedInAs": "{name} olarak giriş yaptın",
+    "error": "Giriş şu an yapılamıyor. Lütfen biraz sonra tekrar dene."
+  },
+  "admin": {
+    "title": "Yönetim paneli",
+    "loginRequired": "Yönetim paneli için giriş yap.",
+    "notAdmin": "Bu hesabın yönetici yetkisi yok.",
+    "refresh": "Yenile",
+    "users": "Üye",
+    "last7": "son 7 gün",
+    "downloads": "İndirme",
+    "activeInstalls": "Aktif kurulum (30 gün)",
+    "totalInstalls": "toplam",
+    "latest": "Son sürüm",
+    "byVersion": "Sürüme göre aktif kurulumlar (30 gün)",
+    "version": "Sürüm",
+    "platform": "Platform",
+    "count": "Adet",
+    "empty": "Henüz veri yok.",
+    "releases": "Sürümler ve zorunlu güncelleme",
+    "releasesHelp": "Bir sürümü \"Zorunlu\" yaparsan, ondan eski tüm uygulamalar bir sonraki kontrolde (açılışta ya da 6 saat içinde) kilitlenir ve güncellemeden kullanılamaz.",
+    "notes": "Notlar",
+    "published": "Yayında",
+    "mandatory": "Zorunlu",
+    "date": "Tarih",
+    "delete": "Sil",
+    "confirmMandatory": "{version} zorunlu yapılsın mı? Daha eski sürümü kullanan herkesin uygulaması kilitlenecek.",
+    "confirmDelete": "{version} kaydı silinsin mi? (GitHub'daki dosyalar silinmez.)",
+    "addRelease": "Sürüm ekle",
+    "addReleaseHelp": "Önce dosyaları GitHub Release olarak yayınla (uygulama reposunda v etiketi gönder). Release workflow'u sürümü buraya kendisi de ekler.",
+    "versionPlaceholder": "ör. 0.2.0",
+    "notesPlaceholder": "Yenilikler (uygulamada gösterilir)",
+    "mandatoryLabel": "Zorunlu güncelleme",
+    "save": "Kaydet",
+    "recentUsers": "Son üyeler",
+    "email": "E-posta",
+    "name": "Ad",
+    "joined": "Üyelik",
+    "lastLogin": "Son giriş"
   }
 }

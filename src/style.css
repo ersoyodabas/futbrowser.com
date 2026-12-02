@@ -648,3 +648,205 @@ summary:focus-visible,
     transition: none;
   }
 }
+
+/* --- Üyelik / giriş --- */
+.signin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 520px;
+  margin: 0 auto 36px;
+  padding: 28px;
+  text-align: center;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.signin h3 {
+  font-size: 20px;
+}
+
+.signin p {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.signin small {
+  color: var(--muted);
+}
+
+.gbtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 44px;
+}
+
+.gbtn--pending {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.gbtn__error,
+.form-error {
+  margin: 8px 0 0;
+  color: #c92a2a;
+  font-size: 14px;
+  text-align: center;
+}
+
+.member {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 32px;
+  color: var(--ink-2);
+}
+
+.member img,
+.nav__user img {
+  border-radius: 50%;
+}
+
+.link-btn {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  color: var(--brand-2);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link-btn.danger {
+  color: #c92a2a;
+}
+
+.downloads--locked .download {
+  opacity: 0.75;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  transform: none;
+  opacity: 0.7;
+}
+
+.nav__user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav__logout,
+.nav__login {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* --- Yönetim paneli --- */
+.admin {
+  padding-top: 40px;
+  padding-bottom: 80px;
+  min-height: 70vh;
+}
+
+.admin h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+
+.tile b {
+  font-size: 30px;
+}
+
+.tile span {
+  color: var(--ink-2);
+}
+
+.tile small,
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card {
+  margin: 20px 0;
+  padding: 24px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid var(--line);
+  overflow-x: auto;
+}
+
+.card h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.card th,
+.card td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.card textarea,
+.add-release input {
+  width: 100%;
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.row--mandatory {
+  background: #fff4e6;
+}
+
+.add-release {
+  display: grid;
+  gap: 10px;
+  max-width: 520px;
+  margin-top: 24px;
+}
+
+.add-release textarea {
+  width: 100%;
+}

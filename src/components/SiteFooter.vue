@@ -1,6 +1,5 @@
 <script setup>
 import { useI18n } from 'vue-i18n';
-import { RELEASES_PAGE } from '../config.js';
 
 const { t } = useI18n();
 const base = import.meta.env.BASE_URL;
@@ -16,7 +15,6 @@ const year = new Date().getFullYear();
       </div>
       <nav class="footer__links">
         <a :href="`${base}privacy/`">{{ t('footer.privacy') }}</a>
-        <a :href="RELEASES_PAGE" target="_blank" rel="noopener">{{ t('footer.releases') }}</a>
       </nav>
     </div>
     <div class="container">

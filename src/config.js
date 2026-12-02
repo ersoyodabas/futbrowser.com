@@ -1,20 +1,6 @@
-// Kurulum dosyaları bu public reponun GitHub Releases bölümünde durur.
-// Uygulama reposundaki release.yml her sürümde dosyaları bu SABİT adlarla yükler;
-// "releases/latest/download/<ad>" her zaman en son sürüme yönlenir, bu yüzden site sürüm değişince güncellenmez.
-export const REPO = 'ersoyodabas/futbrowser.com';
+// API (Coolify'da çalışan .NET API) ve Google girişi ayarları. Derlemede VITE_API_URL / VITE_GOOGLE_CLIENT_ID ile değiştirilebilir.
+// Kurulum dosyaları private uygulama reposunun Releases'ında durur; indirme adresini yalnızca giriş yapmış üyelere API verir.
+export const API_URL = (import.meta.env.VITE_API_URL || 'https://futbrowser-api.141.136.36.71.sslip.io').replace(/\/+$/, '');
+export const GOOGLE_CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID || '544282354056-37iehcetu2kk6a9bthnsqhivv7lce9j8.apps.googleusercontent.com';
 
-const latest = (file) => `https://github.com/${REPO}/releases/latest/download/${file}`;
-
-export const DOWNLOADS = {
-  mac: {
-    file: 'fut-browser-mac-universal.dmg',
-    url: latest('fut-browser-mac-universal.dmg'),
-  },
-  win: {
-    file: 'fut-browser-windows-setup.exe',
-    url: latest('fut-browser-windows-setup.exe'),
-  },
-};
-
-export const RELEASES_PAGE = `https://github.com/${REPO}/releases`;
-export const LATEST_RELEASE_API = `https://api.github.com/repos/${REPO}/releases/latest`;
+export const PLATFORMS = ['mac', 'win'];

@@ -8,7 +8,9 @@
     "download": "Download",
     "install": "Install",
     "faq": "FAQ",
-    "language": "Language"
+    "language": "Language",
+    "admin": "Admin",
+    "backToSite": "Back to site"
   },
   "hero": {
     "eyebrow": "Free for macOS and Windows",
@@ -19,7 +21,8 @@
     "download": "Download the app",
     "otherPlatforms": "Other platforms",
     "version": "Version {version}",
-    "screenshotAlt": "fut-browser grid view: four independent browser profiles side by side"
+    "screenshotAlt": "fut-browser grid view: four independent browser profiles side by side",
+    "freeMembership": "Free membership"
   },
   "features": {
     "title": "Built for working with many accounts",
@@ -55,13 +58,13 @@
       },
       "privacy": {
         "title": "Your data stays with you",
-        "text": "No account, no ads, no analytics or telemetry. Profiles and sessions are stored only on your computer."
+        "text": "No ads or analytics in the app. Your profiles, sessions and passwords are stored only on your computer."
       }
     }
   },
   "download": {
     "title": "Download fut-browser",
-    "subtitle": "Free. No sign-up required.",
+    "subtitle": "Free. Sign in with your Google account and download right away.",
     "recommended": "Your system",
     "mac": {
       "name": "macOS",
@@ -75,8 +78,11 @@
       "requirement": "Windows 10 (1809) or later",
       "button": "Download for Windows (.exe)"
     },
-    "allReleases": "All releases and SHA-256 checksums",
-    "updated": "Latest version {version} · {date}"
+    "updated": "Latest version {version} · {date}",
+    "loginFirst": "Sign in to download",
+    "preparing": "Preparing…",
+    "errorAuth": "Your session has expired. Please sign in again.",
+    "errorFailed": "The file could not be prepared right now. Please try again later."
   },
   "install": {
     "title": "Installation",
@@ -109,11 +115,15 @@
     "items": [
       {
         "q": "Is fut-browser free?",
-        "a": "Yes. The app is free, and you do not need to create an account or sign up."
+        "a": "Yes. Both the app and the membership are free. You only need to sign in with your Google account to download."
+      },
+      {
+        "q": "Why do I need to sign in with Google?",
+        "a": "Membership lets us know our users and announce important updates. There is no charge, and your password never reaches us."
       },
       {
         "q": "Where is my data stored?",
-        "a": "Your profiles, sessions, settings and saved passwords are stored only on your own computer. fut-browser does not send your personal data to us. See the Privacy Policy for details."
+        "a": "Your profiles, sessions, settings and saved passwords are stored only on your own computer. The website keeps only your Google account name, email address and profile picture. To check for updates, the app sends only a random installation ID, its version number and your operating system version. See the Privacy Policy for details."
       },
       {
         "q": "Why do I see a security warning?",
@@ -121,7 +131,7 @@
       },
       {
         "q": "How do I update?",
-        "a": "The app does not update itself. When a new version is out, download it from this page and install it over your current installation. Your profiles and settings are kept."
+        "a": "The app lets you know when a new version is out. Download it and install it over your current installation. Your profiles and settings are kept. Some updates are required: in that case the old version cannot be used until you update."
       },
       {
         "q": "Is there a Linux version?",
@@ -131,8 +141,53 @@
   },
   "footer": {
     "privacy": "Privacy Policy",
-    "releases": "Releases",
     "disclaimer": "fut-browser is an independent project. It is not affiliated with or endorsed by Electronic Arts, Google or any other third party. Trademarks mentioned belong to their owners.",
     "rights": "© {year} fut-browser"
+  },
+  "auth": {
+    "title": "Sign up for free to download",
+    "text": "Just sign in with your Google account to download. Membership is free and there is no form to fill in.",
+    "note": "We only receive your name, email address and profile picture. Your password never reaches us.",
+    "login": "Sign in",
+    "logout": "Sign out",
+    "signedInAs": "Signed in as {name}",
+    "error": "Sign-in is not available right now. Please try again later."
+  },
+  "admin": {
+    "title": "Admin panel",
+    "loginRequired": "Sign in to open the admin panel.",
+    "notAdmin": "This account is not an administrator.",
+    "refresh": "Refresh",
+    "users": "Members",
+    "last7": "last 7 days",
+    "downloads": "Downloads",
+    "activeInstalls": "Active installs (30 days)",
+    "totalInstalls": "total",
+    "latest": "Latest version",
+    "byVersion": "Active installs by version (30 days)",
+    "version": "Version",
+    "platform": "Platform",
+    "count": "Count",
+    "empty": "No data yet.",
+    "releases": "Releases and required updates",
+    "releasesHelp": "If you mark a release as \"Required\", every older app is locked at its next check (on launch or within 6 hours) and cannot be used until it is updated.",
+    "notes": "Notes",
+    "published": "Published",
+    "mandatory": "Required",
+    "date": "Date",
+    "delete": "Delete",
+    "confirmMandatory": "Make {version} required? The app will be locked for everyone on an older version.",
+    "confirmDelete": "Delete the {version} entry? (Files on GitHub are not deleted.)",
+    "addRelease": "Add release",
+    "addReleaseHelp": "Publish the files as a GitHub Release first (push a v tag in the app repository). The release workflow also adds the version here on its own.",
+    "versionPlaceholder": "e.g. 0.2.0",
+    "notesPlaceholder": "What is new (shown in the app)",
+    "mandatoryLabel": "Required update",
+    "save": "Save",
+    "recentUsers": "Recent members",
+    "email": "Email",
+    "name": "Name",
+    "joined": "Joined",
+    "lastLogin": "Last sign-in"
   }
 }

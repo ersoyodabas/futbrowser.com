@@ -2,19 +2,21 @@
 import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 import UiIcon from './UiIcon.vue';
-import { DOWNLOADS, RELEASES_PAGE } from '../config.js';
+import GoogleButton from './GoogleButton.vue';
+import { PLATFORMS } from '../config.js';
 import { usePlatform } from '../composables/usePlatform.js';
 import { useRelease, formatSize } from '../composables/useRelease.js';
+import { useAuth } from '../composables/useAuth.js';
+import { useDownload } from '../composables/useDownload.js';
 
 const { t, locale } = useI18n();
 const platform = usePlatform();
 const release = useRelease();
+const { user, isLoggedIn, ready, logout } = useAuth();
+const { download, busy, error } = useDownload();
 
 // Ziyaretçinin sistemi ilk sırada ve vurgulu gösterilir.
-const cards = computed(() => {
-  const list = ['mac', 'win'];
-  return platform.value === 'win' ? list.reverse() : list;
-});
+const cards = computed(() => (platform.value === 'win' ? [...PLATFORMS].reverse() : PLATFORMS));
 
 const updated = computed(() => {
   const r = release.value;
@@ -31,7 +33,20 @@ const updated = computed(() => {
         <h2>{{ t('download.title') }}</h2>
         <p>{{ t('download.subtitle') }}</p>
       </header>
-      <div class="downloads">
+
+      <div class="signin" v-if="ready && !isLoggedIn">
+        <h3>{{ t('auth.title') }}</h3>
+        <p>{{ t('auth.text') }}</p>
+        <GoogleButton />
+        <small>{{ t('auth.note') }}</small>
+      </div>
+      <div class="member" v-else-if="isLoggedIn">
+        <img v-if="user.pictureUrl" :src="user.pictureUrl" alt="" width="36" height="36" referrerpolicy="no-referrer" />
+        <span>{{ t('auth.signedInAs', { name: user.name || user.email }) }}</span>
+        <button type="button" class="link-btn" @click="logout">{{ t('auth.logout') }}</button>
+      </div>
+
+      <div class="downloads" :class="{ 'downloads--locked': !isLoggedIn }">
         <article
           v-for="os in cards"
           :key="os"
@@ -43,17 +58,15 @@ const updated = computed(() => {
           <h3>{{ t(`download.${os}.name`) }}</h3>
           <p class="download__detail">{{ t(`download.${os}.detail`) }}</p>
           <p class="download__req">{{ t(`download.${os}.requirement`) }}</p>
-          <a class="btn btn--primary" :href="DOWNLOADS[os].url">
+          <button type="button" class="btn btn--primary" :disabled="!isLoggedIn || busy === os" @click="download(os)">
             <UiIcon name="download" :size="20" />
-            {{ t(`download.${os}.button`) }}
-          </a>
+            {{ busy === os ? t('download.preparing') : isLoggedIn ? t(`download.${os}.button`) : t('download.loginFirst') }}
+          </button>
           <p class="download__size" v-if="release && release.sizes[os]">{{ formatSize(release.sizes[os]) }}</p>
         </article>
       </div>
-      <p class="downloads__foot">
-        <span v-if="updated">{{ updated }} · </span>
-        <a :href="RELEASES_PAGE" target="_blank" rel="noopener">{{ t('download.allReleases') }}</a>
-      </p>
+      <p class="form-error" v-if="error">{{ t(error === 'auth' ? 'download.errorAuth' : 'download.errorFailed') }}</p>
+      <p class="downloads__foot" v-if="updated">{{ updated }}</p>
     </div>
   </section>
 </template>

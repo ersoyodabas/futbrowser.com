@@ -241,7 +241,7 @@
           <h1 id="page-title">fut-browser Privacy Policy</h1>
           <p class="dates">
             <span><strong>Effective date:</strong> <time datetime="2026-11-30">November 30, 2026</time></span>
-            <span><strong>Last updated:</strong> <time datetime="2026-11-30">November 30, 2026</time></span>
+            <span><strong>Last updated:</strong> <time datetime="2026-12-02">December 2, 2026</time></span>
           </p>
           <p class="lede">
             fut-browser is a desktop application, built with Electron, that lets you run multiple independent browser
@@ -291,10 +291,11 @@
             internet access to load the websites you choose to visit.
           </p>
           <p>
-            fut-browser is designed to keep your information on your own computer. It does not require an account, and it does
-            not send your personal data or application data to servers operated by us. This policy describes what the app stores
-            locally, the limited network requests the app makes on its own, and how websites and services you access through
-            the app may handle your information.
+            fut-browser is designed to keep your information on your own computer. The app itself does not require an account
+            and does not send your browsing data, profiles, or saved passwords to us. To download the app from our website
+            (futbrowser.com) you sign in with your Google account (free membership), and the app checks our server for updates.
+            This policy describes what we receive in those two cases, what the app stores locally, the other network requests
+            the app makes on its own, and how websites and services you access through the app may handle your information.
           </p>
           <p>By installing or using fut-browser, you acknowledge the practices described in this policy.</p>
         </section>
@@ -302,8 +303,27 @@
         <section id="information-we-collect" aria-labelledby="h-collect">
           <h2 id="h-collect"><span class="num">2</span>Information We Collect</h2>
           <p>
-            <strong>We do not collect personal information through fut-browser.</strong> No information about you, your
-            browsing, or your use of the app is transmitted to us or to any server we operate.
+            We collect only the limited information described below. We never receive your browsing, the websites you sign in
+            to, or anything you store in your browser profiles.
+          </p>
+
+          <h3>Website membership (Google sign-in)</h3>
+          <p>
+            To download fut-browser from futbrowser.com you sign in with your Google account using Google Sign-In. Google tells
+            us your Google account identifier, name, email address, and profile picture address. Your Google password is never
+            shared with us. We store this information together with the date you joined, the date and number of your sign-ins,
+            and a record of each download (version, platform, and time). We use it to provide the download, to understand how
+            many people use fut-browser, and to contact you about important changes to the app.
+          </p>
+
+          <h3>Update checks by the app</h3>
+          <p>
+            When fut-browser starts and every few hours while it runs, it asks our server (operated by us) whether a newer or
+            required version is available. The request contains a random installation identifier created by the app on first
+            launch, the app version, your operating system type and version, and processor architecture. It does not contain your
+            name, email address, or any profile data, and it is not linked to your website membership. We store the installation
+            identifier with these details and the dates it was first and last seen, so we can see which versions are in use and
+            enforce required updates.
           </p>
 
           <h3>Information processed and stored on your device</h3>
@@ -316,8 +336,8 @@
 
           <h3>Network requests made by the app itself</h3>
           <p>
-            Apart from loading the websites you open, fut-browser makes the following requests on its own. None of them are
-            sent to us.
+            Apart from loading the websites you open and the update check described above, fut-browser makes the following
+            requests on its own. None of them are sent to us.
           </p>
           <ul>
             <li>
@@ -348,8 +368,10 @@
             <li>Saved usernames or passwords.</li>
             <li>Profile names, profile email labels, bookmarks, or settings.</li>
             <li>Files you download or page preview images.</li>
-            <li>Your name, contact details, or any account information. fut-browser does not require registration or sign-in.</li>
-            <li>Usage analytics, telemetry, crash reports, advertising identifiers, or device fingerprints.</li>
+            <li>Any account information inside the app. The app itself does not require registration or sign-in; only the
+              website download requires Google sign-in, as described above.</li>
+            <li>Usage analytics, crash reports, advertising identifiers, or device fingerprints. The only information the app
+              sends us is the update check described above.</li>
             <li>Camera, microphone, location, or clipboard data. fut-browser does not use these itself. If a website asks for
               access, fut-browser asks you first. If you allow it, the data goes directly to that website.</li>
           </ul>
@@ -475,13 +497,15 @@
         <section id="data-sharing" aria-labelledby="h-sharing">
           <h2 id="h-sharing"><span class="num">7</span>Data Sharing</h2>
           <p>
-            We do not sell, rent, trade, or share your personal information. Because fut-browser does not send your personal or
-            application data to us, we do not hold any such data that could be shared with or disclosed to others, including
-            advertisers, data brokers, or public authorities.
+            We do not sell, rent, or trade your personal information, and we do not share it with advertisers or data brokers.
+            Membership and update-check data is stored on a server we rent from our hosting provider, which processes it only
+            to run the service. We may disclose information if required by law. Installation files are delivered through
+            GitHub, which receives your IP address when you download them.
           </p>
           <p>The only information fut-browser transmits on its own is:</p>
           <ul>
-            <li>the extension update requests to Google described in <a href="#information-we-collect">Information We Collect</a>, and</li>
+            <li>the update check to our server described in <a href="#information-we-collect">Information We Collect</a>,</li>
+            <li>the extension update requests to Google described in the same section, and</li>
             <li>requests to the websites you open, including downloading their icons.</li>
           </ul>
           <p>Any other information that websites, extensions, or online services receive is information you provide to them directly while using them.</p>
@@ -491,10 +515,10 @@
           <h2 id="h-security"><span class="num">8</span>Data Security</h2>
           <ul>
             <li>
-              <strong>Saved passwords</strong> are encrypted using your operating system's built-in protection, accessed through
-              Electron's <code>safeStorage</code> interface (on Windows, the Data Protection API tied to your Windows user
-              account). If this protection is unavailable on your system, fut-browser does not save passwords at all. The website
-              address and username stored with each saved password are not encrypted.
+              <strong>Saved passwords</strong> and Web App account passwords are stored in the app's settings file
+              (<code>profiles.json</code>) without separate encryption, so that the file can be exported and moved to another
+              computer. The file is written with permissions that allow only your user account to read it. Anyone with access to
+              your user account, or to an exported copy of the file, can read these passwords.
             </li>
             <li>
               <strong>Other local data</strong>, such as profile settings, bookmarks, page previews, and website data, is stored
@@ -523,8 +547,10 @@
         <section id="retention-deletion" aria-labelledby="h-retention">
           <h2 id="h-retention"><span class="num">9</span>Data Retention and Deletion</h2>
           <p>
-            We do not retain any of your data, because we never receive it. Information stored locally by fut-browser remains on
-            your computer until you delete it. You can delete it in the following ways:
+            We keep your membership data for as long as your membership exists, and installation records for as long as they
+            are useful to see which versions are in use. To delete your membership and download records, contact us using the
+            details in <a href="#contact">Contact Information</a>. Information stored locally by fut-browser remains
+            on your computer until you delete it. You can delete it in the following ways:
           </p>
           <ul>
             <li>
@@ -532,8 +558,8 @@
               storage, cache, saved passwords, installed extensions, bookmarks, settings, and preview image.
             </li>
             <li>
-              <strong>Delete saved passwords:</strong> you can remove individual saved passwords, or all saved passwords for a
-              profile, from the app's password management screen.
+              <strong>Delete saved passwords:</strong> saved passwords are removed when you delete the profile they belong to,
+              and Web App account passwords when you remove the account from the Web App account list.
             </li>
             <li>
               <strong>Delete bookmarks:</strong> you can remove individual bookmarks within the app.

@@ -1,8 +1,16 @@
 # futbrowser.com
 
-fut-browser masaüstü uygulamasının indirme sitesi (Vue 3 + Vite, TR/EN). GitHub Pages üzerinde yayınlanır; kurulum dosyaları bu reponun **Releases** bölümünde durur.
+fut-browser masaüstü uygulamasının indirme sitesi (Vue 3 + Vite, TR/EN). Site GitHub Pages'te yayınlanır.
 
-Uygulamanın kaynak kodu ayrı ve gizli bir repodadır (`ersoyodabas/fut-browser`). O reponun `release.yml` workflow'u her `v*` etiketinde dosyaları derleyip buraya yükler.
+İndirmek için ücretsiz üyelik gerekir: ziyaretçi Google ile giriş yapar, site `futbrowser-api`'den kısa ömürlü bir indirme adresi alır. Kurulum dosyaları gizli uygulama reposunun (`ersoyodabas/fut-browser`) Releases bölümünde durur ve doğrudan herkese açık değildir.
+
+```
+Site (Pages) ──Google ID token──► futbrowser-api (Coolify, .NET 10 + PostgreSQL)
+                                     │ kullanıcı kaydı, JWT
+     ◄──── imzalı GitHub adresi ─────┤ POST /api/downloads/{mac|win}
+                                     │
+Uygulama ── POST /api/updates/check ─┘ sürüm takibi, zorunlu güncelleme
+```
 
 ## Geliştirme
 
@@ -10,58 +18,45 @@ Uygulamanın kaynak kodu ayrı ve gizli bir repodadır (`ersoyodabas/fut-browser
 npm install
 npm run dev       # http://localhost:5173
 npm run build     # dist/
-npm run preview   # derlenmiş siteyi yerelde aç
 ```
 
 | Dosya | Görev |
 |---|---|
-| `src/config.js` | Repo adı ve indirme dosyalarının sabit adları |
+| `src/config.js` | API adresi ve Google Client ID (`VITE_API_URL`, `VITE_GOOGLE_CLIENT_ID` ile değiştirilebilir) |
+| `src/api.js` | API çağrıları; oturum token'ı localStorage'da (`futbrowser.token`) |
+| `src/composables/useAuth.js` | Google ile giriş, oturum, yönetici bilgisi |
+| `src/composables/useDownload.js` | İmzalı indirme adresini alıp indirmeyi başlatır |
+| `src/composables/useRelease.js` | Son sürüm no, tarih, dosya boyutu |
+| `src/components/GoogleButton.vue` | Google Identity Services butonu |
+| `src/components/AdminPanel.vue` | Yönetim paneli (`#/admin`): istatistikler, sürümler, zorunlu güncelleme |
 | `src/i18n/tr.json`, `en.json` | Tüm metinler |
-| `src/components/` | Sayfa bölümleri (NavBar, Hero, Features, Download, Install, Faq, Footer) |
-| `src/composables/usePlatform.js` | Ziyaretçinin sistemini (macOS / Windows) tanır |
-| `src/composables/useRelease.js` | GitHub API'den son sürüm no, tarih ve dosya boyutu (yalnızca bilgi; butonlar buna bağlı değil) |
 | `public/privacy/index.html` | Gizlilik politikası (kaynağı: uygulama reposundaki `docs/index.html`) |
-| `public/CNAME` | Özel alan adı |
 | `.github/workflows/pages.yml` | `main`'e her push'ta derler ve Pages'e yayınlar |
 
-İndirme butonları `https://github.com/ersoyodabas/futbrowser.com/releases/latest/download/<dosya>` adresini kullanır. Bu adres her zaman en son sürüme yönlenir, bu yüzden yeni sürümde sitede bir şey değiştirmek gerekmez.
+Yönetim paneli yalnızca API'deki `Admin__Emails` listesinde olan hesaplara açılır.
 
-## İlk kurulum (bir kez)
+## Yeni sürüm ve zorunlu güncelleme
 
-1. **Pages:** bu reponun Settings → Pages → Build and deployment → Source: **GitHub Actions**.
-2. **Token:** GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token.
-   - Repository access: **Only select repositories** → `ersoyodabas/futbrowser.com`
-   - Permissions → Repository permissions → **Contents: Read and write**
-   - Token'ı uygulama reposuna (`ersoyodabas/fut-browser`) Settings → Secrets and variables → Actions → **New repository secret** ile `SITE_REPO_TOKEN` adıyla ekle.
-3. **Alan adı (Hostinger):** yalnızca alan adı yeterli, hosting paketi gerekmez. hPanel → Domains → futbrowser.com → **DNS / Nameservers** → DNS kayıtları:
+1. Uygulama reposunda `package.json` sürümünü yükselt, commit'le, `git tag v0.2.0 && git push origin main v0.2.0`.
+2. **release** workflow'u dosyaları uygulama reposunun Releases bölümüne yükler. `RELEASE_API_KEY` secret'ı tanımlıysa sürümü API'ye de kaydeder.
+3. Sitede `#/admin` → Sürümler. Sürüm burada değilse **Sürüm ekle** ile ekle. Notları yaz.
+4. Zorunlu yapmak için **Zorunlu**'yu işaretle. Daha eski sürümdeki tüm uygulamalar bir sonraki kontrolde (açılışta ya da 6 saat içinde) kilitlenir. Kilit, kullanıcı internete bağlı olmasa da son bilinen bilgiyle devam eder.
+
+## Alan adı (Hostinger, futbrowser.com alınınca)
+
+1. hPanel → DNS kayıtları:
 
    | Tür | Ad | Değer |
    |---|---|---|
-   | A | @ | 185.199.108.153 |
-   | A | @ | 185.199.109.153 |
-   | A | @ | 185.199.110.153 |
-   | A | @ | 185.199.111.153 |
+   | A | @ | 185.199.108.153, .109.153, .110.153, .111.153 |
    | CNAME | www | ersoyodabas.github.io |
+   | A | api | 141.136.36.71 (Coolify VPS) |
 
-   Hostinger'ın `@` ve `www` için varsayılan A/CNAME (park sayfası) kayıtlarını sil.
-4. **Alan adı doğrulama (önerilir):** GitHub → profil Settings → Pages → **Add a domain** → `futbrowser.com`. Verilen TXT kaydını Hostinger DNS'ine ekle, ardından **Verify**'a tıkla. Böylece başkası alan adını kendi Pages sitesine bağlayamaz.
-5. Bu reponun Settings → Pages → **Custom domain** → `futbrowser.com` → Save. DNS yayılınca (birkaç dakikadan 24 saate kadar) **Enforce HTTPS**'i işaretle.
-6. Actions → **pages** → Run workflow. Alan adı bağlandıktan sonra site `/` yolu ile yeniden derlenir.
-
-Alan adı bağlanana kadar site `https://ersoyodabas.github.io/futbrowser.com/` adresinde çalışır.
-
-## Yeni sürüm yayınlama
-
-Uygulama reposunda:
-
-```bash
-# package.json'daki "version" alanını güncelle (ör. 0.2.0), commit'le, sonra:
-git tag v0.2.0
-git push origin main v0.2.0
-```
-
-Actions'ta **release** workflow'u çalışır. Bitince bu repoda `v0.2.0` adlı bir Release açılır ve site otomatik olarak yeni sürümü indirtir.
+2. GitHub → profil Settings → Pages → **Add a domain** → TXT ile doğrula. Bu reponun Settings → Pages → Custom domain `futbrowser.com` → **Enforce HTTPS**.
+3. Coolify → futbrowser-api → Domains: `https://api.futbrowser.com`. Ardından `Site__DownloadPage=https://futbrowser.com/#download` yap ve yeniden dağıt.
+4. `src/config.js` içindeki API adresini, uygulamadaki `updater.js` `DEFAULT_API_URL` değerini ve release.yml'deki `FUT_API_URL`'i `https://api.futbrowser.com` yap.
+5. Google Cloud → futbrowser → Clients → Web client: `https://futbrowser.com` kaynağının ekli olduğunu kontrol et.
 
 ## Gizlilik politikasını güncelleme
 
-Uygulama reposundaki `docs/index.html` dosyasını düzenle, sonra `public/privacy/index.html` olarak buraya kopyala ve push et.
+Uygulama reposundaki `docs/index.html` dosyasını düzenle, `public/privacy/index.html` olarak buraya kopyala ve push et.
