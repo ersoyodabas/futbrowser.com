@@ -1,4 +1,4 @@
-# futbrowser.com
+# futbrowser.cloud
 
 fut-browser masaüstü uygulamasının indirme sitesi (Vue 3 + Vite, TR/EN). Site GitHub Pages'te yayınlanır.
 
@@ -42,7 +42,7 @@ Yönetim paneli yalnızca API'deki `Admin__Emails` listesinde olan hesaplara aç
 3. Sitede `#/admin` → Sürümler. Sürüm burada değilse **Sürüm ekle** ile ekle. Notları yaz.
 4. Zorunlu yapmak için **Zorunlu**'yu işaretle. Daha eski sürümdeki tüm uygulamalar bir sonraki kontrolde (açılışta ya da 6 saat içinde) kilitlenir. Kilit, kullanıcı internete bağlı olmasa da son bilinen bilgiyle devam eder.
 
-## Alan adı (Hostinger, futbrowser.com alınınca)
+## Alan adı (Hostinger, futbrowser.cloud)
 
 1. hPanel → DNS kayıtları:
 
@@ -52,10 +52,10 @@ Yönetim paneli yalnızca API'deki `Admin__Emails` listesinde olan hesaplara aç
    | CNAME | www | ersoyodabas.github.io |
    | A | api | 141.136.36.71 (Coolify VPS) |
 
-2. GitHub → profil Settings → Pages → **Add a domain** → TXT ile doğrula. Bu reponun Settings → Pages → Custom domain `futbrowser.com` → **Enforce HTTPS**.
-3. Coolify → futbrowser-api → Domains: `https://api.futbrowser.com`. Ardından `Site__DownloadPage=https://futbrowser.com/#download` yap ve yeniden dağıt.
-4. `src/config.js` içindeki API adresini, uygulamadaki `updater.js` `DEFAULT_API_URL` değerini ve release.yml'deki `FUT_API_URL`'i `https://api.futbrowser.com` yap.
-5. Google Cloud → futbrowser → Clients → Web client: `https://futbrowser.com` kaynağının ekli olduğunu kontrol et.
+2. GitHub → profil Settings → Pages → **Add a domain** → TXT ile doğrula. Bu reponun Settings → Pages → Custom domain `futbrowser.cloud` → **Enforce HTTPS**.
+3. Coolify → futbrowser-api → Domains: `https://api.futbrowser.cloud`. Ardından `Site__DownloadPage=https://futbrowser.cloud/#download` yap ve yeniden dağıt.
+4. `src/config.js` içindeki API adresini, uygulamadaki `updater.js` `DEFAULT_API_URL` değerini ve release.yml'deki `FUT_API_URL`'i `https://api.futbrowser.cloud` yap.
+5. Google Cloud → futbrowser → Clients → Web client: `https://futbrowser.cloud` kaynağının ekli olduğunu kontrol et.
 
 ## Gizlilik politikasını güncelleme
 
