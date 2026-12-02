@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "fut-browser · FC 27 Web App hesaplarını tek pencereden yönet",
+    "title": "FutBrowser · FC 27 Web App hesaplarını tek pencereden yönet",
     "description": "EA SPORTS FC 27 Web App hesaplarını topluca yönet: tek tıkla giriş, kadro kurma, görev (SBC) çözme ve transfer pazarı, hepsi yan yana açık bağımsız profillerde. macOS ve Windows için ücretsiz."
   },
   "nav": {
@@ -22,7 +22,7 @@
     "download": "Uygulamayı indir",
     "otherPlatforms": "Diğer platformlar",
     "version": "Sürüm {version}",
-    "screenshotAlt": "fut-browser ızgara görünümü: dört bağımsız tarayıcı profili yan yana",
+    "screenshotAlt": "FutBrowser ızgara görünümü: dört bağımsız tarayıcı profili yan yana",
     "freeMembership": "Ücretsiz üyelik",
     "chips": {
       "login": "Tek tıkla giriş",
@@ -76,7 +76,7 @@
     }
   },
   "download": {
-    "title": "fut-browser'ı indir",
+    "title": "FutBrowser'ı indir",
     "subtitle": "Ücretsiz. Google hesabınla giriş yapıp hemen indir.",
     "recommended": "Senin sistemin",
     "mac": {
@@ -100,13 +100,13 @@
   },
   "install": {
     "title": "Kurulum",
-    "subtitle": "fut-browser henüz Apple ve Microsoft tarafından imzalanmadığı için ilk açılışta bir güvenlik uyarısı görebilirsin. Bu, bilinmeyen yayıncılardan gelen tüm uygulamalar için normaldir.",
+    "subtitle": "FutBrowser henüz Apple ve Microsoft tarafından imzalanmadığı için ilk açılışta bir güvenlik uyarısı görebilirsin. Bu, bilinmeyen yayıncılardan gelen tüm uygulamalar için normaldir.",
     "mac": {
       "title": "macOS",
       "steps": [
-        "İndirdiğin .dmg dosyasını aç ve fut-browser'ı Uygulamalar klasörüne sürükle.",
-        "fut-browser'ı aç. \"Doğrulanamadı\" uyarısı çıkarsa Bitti'ye tıkla.",
-        "Sistem Ayarları → Gizlilik ve Güvenlik bölümüne git, aşağı kaydır ve fut-browser için \"Yine de Aç\"a tıkla.",
+        "İndirdiğin .dmg dosyasını aç ve FutBrowser'ı Uygulamalar klasörüne sürükle.",
+        "FutBrowser'ı aç. \"Doğrulanamadı\" uyarısı çıkarsa Bitti'ye tıkla.",
+        "Sistem Ayarları → Gizlilik ve Güvenlik bölümüne git, aşağı kaydır ve FutBrowser için \"Yine de Aç\"a tıkla.",
         "Uygulamayı tekrar aç ve onayla. Bu adım yalnızca ilk açılışta gerekir."
       ],
       "damagedTitle": "\"Uygulama hasarlı\" uyarısı mı aldın?",
@@ -115,10 +115,10 @@
     "win": {
       "title": "Windows",
       "steps": [
-        "İndirdiğin fut-browser-windows-setup.exe dosyasını çalıştır.",
+        "İndirdiğin FutBrowser-windows-setup.exe dosyasını çalıştır.",
         "\"Windows bilgisayarınızı korudu\" ekranı çıkarsa \"Ek bilgi\"ye tıkla.",
         "\"Yine de çalıştır\"a tıkla ve kurulum sihirbazını tamamla.",
-        "fut-browser'ı Başlat menüsünden ya da masaüstü kısayolundan aç."
+        "FutBrowser'ı Başlat menüsünden ya da masaüstü kısayolundan aç."
       ]
     },
     "copy": "Kopyala",
@@ -129,12 +129,12 @@
     "title": "Sık sorulan sorular",
     "items": [
       {
-        "q": "fut-browser ücretsiz mi?",
+        "q": "FutBrowser ücretsiz mi?",
         "a": "Evet. Uygulama da üyelik de ücretsizdir. İndirmek için Google hesabınla giriş yapman yeterli."
       },
       {
         "q": "Hangi oyunla çalışır? EA hesabım güvende mi?",
-        "a": "fut-browser, EA SPORTS FC 27 Web App'i normal bir tarayıcı gibi açar; oyuna müdahale etmez, otomatik işlem yapmaz. Giriş bilgilerin yalnızca kendi bilgisayarında saklanır ve EA'nın sitesinden başka hiçbir yere gönderilmez. EA'nın kullanım koşullarına uymak senin sorumluluğundadır."
+        "a": "FutBrowser, EA SPORTS FC 27 Web App'i normal bir tarayıcı gibi açar; oyuna müdahale etmez, otomatik işlem yapmaz. Giriş bilgilerin yalnızca kendi bilgisayarında saklanır ve EA'nın sitesinden başka hiçbir yere gönderilmez. EA'nın kullanım koşullarına uymak senin sorumluluğundadır."
       },
       {
         "q": "Neden Google ile giriş gerekiyor?",
@@ -161,8 +161,8 @@
   },
   "footer": {
     "privacy": "Gizlilik Politikası",
-    "disclaimer": "fut-browser bağımsız bir projedir; Electronic Arts, Google veya diğer üçüncü taraflarla bağlantılı değildir ve onlar tarafından onaylanmamıştır. EA SPORTS FC, Electronic Arts Inc.'in ticari markasıdır. Görseller temsilidir; bahsedilen markalar sahiplerine aittir.",
-    "rights": "© {year} fut-browser"
+    "disclaimer": "FutBrowser bağımsız bir projedir; Electronic Arts, Google veya diğer üçüncü taraflarla bağlantılı değildir ve onlar tarafından onaylanmamıştır. EA SPORTS FC, Electronic Arts Inc.'in ticari markasıdır. Görseller temsilidir; bahsedilen markalar sahiplerine aittir.",
+    "rights": "© {year} FutBrowser"
   },
   "auth": {
     "title": "Ücretsiz üye ol ve indir",
@@ -230,7 +230,8 @@
       "joined": "Kayıt tarihi",
       "lastLogin": "Son giriş",
       "logins": "Giriş sayısı",
-      "email": "E-posta"
+      "email": "E-posta",
+      "lastApp": "Son uygulama kullanımı"
     },
     "membersSummary": "{total} üye · {admins} yönetici",
     "logins": "Giriş",
@@ -240,7 +241,10 @@
     "noMembers": "Eşleşen üye yok.",
     "prev": "Önceki",
     "next": "Sonraki",
-    "pageOf": "Sayfa {page} / {pages}"
+    "pageOf": "Sayfa {page} / {pages}",
+    "appUsers": "Uygulama kullanıcısı (30 gün)",
+    "lastApp": "Son uygulama",
+    "appSessions": "Açık oturum"
   },
   "stats": {
     "profiles": {
@@ -295,5 +299,18 @@
     "market": "Transfer pazarı",
     "buy": "Al",
     "rewards": "Ödüller"
+  },
+  "appLogin": {
+    "title": "FutBrowser uygulamasına giriş",
+    "text": "Uygulamayı kullanmak için Google hesabınla giriş yap. Üyelik ücretsizdir.",
+    "confirm": "Uygulamada bu hesapla oturum açılacak:",
+    "continue": "Devam et",
+    "pending": "Bekle…",
+    "switch": "Başka hesap kullan",
+    "done": "Giriş tamamlandı.",
+    "doneHint": "Bu sekmeyi kapatıp FutBrowser uygulamasına dönebilirsin.",
+    "invalid": "Bu bağlantı geçersiz. Girişi FutBrowser uygulamasından yeniden başlat.",
+    "expired": "Oturumunun süresi dolmuş. Lütfen yeniden giriş yap.",
+    "failed": "Giriş şu an tamamlanamadı. Lütfen biraz sonra uygulamadan yeniden dene."
   }
 }

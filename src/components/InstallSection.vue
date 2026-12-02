@@ -4,7 +4,7 @@ import { useI18n } from 'vue-i18n';
 import UiIcon from './UiIcon.vue';
 
 const { t, tm, rt } = useI18n();
-const XATTR = 'xattr -cr /Applications/fut-browser.app';
+const XATTR = 'xattr -cr /Applications/FutBrowser.app';
 const copied = ref(false);
 
 async function copyCommand() {

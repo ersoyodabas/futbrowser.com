@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "fut-browser · Manage all your FC 27 Web App accounts in one window",
+    "title": "FutBrowser · Manage all your FC 27 Web App accounts in one window",
     "description": "Manage your EA SPORTS FC 27 Web App accounts in bulk: one-click sign-in, squad building, SBC solving and the transfer market, all in independent profiles side by side. Free for macOS and Windows."
   },
   "nav": {
@@ -22,7 +22,7 @@
     "download": "Download the app",
     "otherPlatforms": "Other platforms",
     "version": "Version {version}",
-    "screenshotAlt": "fut-browser grid view: four independent browser profiles side by side",
+    "screenshotAlt": "FutBrowser grid view: four independent browser profiles side by side",
     "freeMembership": "Free membership",
     "chips": {
       "login": "One-click sign-in",
@@ -76,7 +76,7 @@
     }
   },
   "download": {
-    "title": "Download fut-browser",
+    "title": "Download FutBrowser",
     "subtitle": "Free. Sign in with your Google account and download right away.",
     "recommended": "Your system",
     "mac": {
@@ -100,13 +100,13 @@
   },
   "install": {
     "title": "Installation",
-    "subtitle": "fut-browser is not yet signed by Apple or Microsoft, so you may see a security warning the first time you open it. This is normal for any app from an unidentified publisher.",
+    "subtitle": "FutBrowser is not yet signed by Apple or Microsoft, so you may see a security warning the first time you open it. This is normal for any app from an unidentified publisher.",
     "mac": {
       "title": "macOS",
       "steps": [
-        "Open the downloaded .dmg file and drag fut-browser into your Applications folder.",
-        "Open fut-browser. If you see a \"could not be verified\" warning, click Done.",
-        "Go to System Settings → Privacy & Security, scroll down and click \"Open Anyway\" next to fut-browser.",
+        "Open the downloaded .dmg file and drag FutBrowser into your Applications folder.",
+        "Open FutBrowser. If you see a \"could not be verified\" warning, click Done.",
+        "Go to System Settings → Privacy & Security, scroll down and click \"Open Anyway\" next to FutBrowser.",
         "Open the app again and confirm. You only need to do this the first time."
       ],
       "damagedTitle": "Seeing an \"app is damaged\" message?",
@@ -115,10 +115,10 @@
     "win": {
       "title": "Windows",
       "steps": [
-        "Run the downloaded fut-browser-windows-setup.exe file.",
+        "Run the downloaded FutBrowser-windows-setup.exe file.",
         "If a \"Windows protected your PC\" screen appears, click \"More info\".",
         "Click \"Run anyway\" and complete the setup wizard.",
-        "Open fut-browser from the Start menu or the desktop shortcut."
+        "Open FutBrowser from the Start menu or the desktop shortcut."
       ]
     },
     "copy": "Copy",
@@ -129,12 +129,12 @@
     "title": "Frequently asked questions",
     "items": [
       {
-        "q": "Is fut-browser free?",
+        "q": "Is FutBrowser free?",
         "a": "Yes. Both the app and the membership are free. You only need to sign in with your Google account to download."
       },
       {
         "q": "Which game does it work with? Is my EA account safe?",
-        "a": "fut-browser opens the EA SPORTS FC 27 Web App like a regular browser; it does not modify the game or automate actions. Your sign-in details are stored only on your computer and are never sent anywhere but EA's own site. Following EA's terms of use is your responsibility."
+        "a": "FutBrowser opens the EA SPORTS FC 27 Web App like a regular browser; it does not modify the game or automate actions. Your sign-in details are stored only on your computer and are never sent anywhere but EA's own site. Following EA's terms of use is your responsibility."
       },
       {
         "q": "Why do I need to sign in with Google?",
@@ -161,8 +161,8 @@
   },
   "footer": {
     "privacy": "Privacy Policy",
-    "disclaimer": "fut-browser is an independent project and is not affiliated with or endorsed by Electronic Arts, Google or any other third party. EA SPORTS FC is a trademark of Electronic Arts Inc. Visuals are illustrative; all trademarks belong to their owners.",
-    "rights": "© {year} fut-browser"
+    "disclaimer": "FutBrowser is an independent project and is not affiliated with or endorsed by Electronic Arts, Google or any other third party. EA SPORTS FC is a trademark of Electronic Arts Inc. Visuals are illustrative; all trademarks belong to their owners.",
+    "rights": "© {year} FutBrowser"
   },
   "auth": {
     "title": "Sign up for free to download",
@@ -230,7 +230,8 @@
       "joined": "Joined",
       "lastLogin": "Last sign-in",
       "logins": "Sign-ins",
-      "email": "Email"
+      "email": "Email",
+      "lastApp": "Last used the app"
     },
     "membersSummary": "{total} members · {admins} admins",
     "logins": "Sign-ins",
@@ -240,7 +241,10 @@
     "noMembers": "No matching members.",
     "prev": "Previous",
     "next": "Next",
-    "pageOf": "Page {page} of {pages}"
+    "pageOf": "Page {page} of {pages}",
+    "appUsers": "App users (30 days)",
+    "lastApp": "Last in app",
+    "appSessions": "Open sessions"
   },
   "stats": {
     "profiles": {
@@ -295,5 +299,18 @@
     "market": "Transfer market",
     "buy": "Buy",
     "rewards": "Rewards"
+  },
+  "appLogin": {
+    "title": "Sign in to the FutBrowser app",
+    "text": "Sign in with your Google account to use the app. Membership is free.",
+    "confirm": "The app will be signed in with this account:",
+    "continue": "Continue",
+    "pending": "Please wait…",
+    "switch": "Use another account",
+    "done": "Signed in.",
+    "doneHint": "You can close this tab and return to the FutBrowser app.",
+    "invalid": "This link is not valid. Start signing in again from the FutBrowser app.",
+    "expired": "Your session has expired. Please sign in again.",
+    "failed": "Signing in could not be completed right now. Please try again from the app in a moment."
   }
 }

@@ -1,7 +1,7 @@
 <script setup>
 import { useI18n } from 'vue-i18n';
 
-// Ana sayfadaki hareketli çizim: fut-browser penceresinde yan yana dört Web App hesabı
+// Ana sayfadaki hareketli çizim: FutBrowser penceresinde yan yana dört Web App hesabı
 // (kadro, görev, transfer pazarı, ödüller). Tamamen özgün SVG; EA'ya ait görsel kullanılmaz.
 const { t } = useI18n();
 
@@ -70,7 +70,7 @@ const MARKET = [
         <text x="158" y="48" class="ha-tab ha-tab--on">{{ t('art.groupA') }}</text>
         <rect x="214" y="32" width="96" height="24" rx="8" fill="#ffffff" fill-opacity=".04" />
         <text x="262" y="48" class="ha-tab">{{ t('art.groupB') }}</text>
-        <text x="736" y="49" class="ha-brand">fut-browser</text>
+        <text x="736" y="49" class="ha-brand">FutBrowser</text>
       </g>
 
       <!-- 1: Kadro -->

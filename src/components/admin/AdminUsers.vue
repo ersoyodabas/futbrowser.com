@@ -94,6 +94,7 @@ async function changeRole(u, next) {
       <option value="joined">{{ t('admin.sort.joined') }}</option>
       <option value="lastLogin">{{ t('admin.sort.lastLogin') }}</option>
       <option value="logins">{{ t('admin.sort.logins') }}</option>
+      <option value="lastApp">{{ t('admin.sort.lastApp') }}</option>
       <option value="email">{{ t('admin.sort.email') }}</option>
     </select>
   </div>
@@ -110,6 +111,7 @@ async function changeRole(u, next) {
           <th>{{ t('admin.lastLogin') }}</th>
           <th class="num">{{ t('admin.logins') }}</th>
           <th class="num">{{ t('admin.downloads') }}</th>
+          <th>{{ t('admin.lastApp') }}</th>
         </tr>
       </thead>
       <tbody v-if="data">
@@ -140,8 +142,12 @@ async function changeRole(u, next) {
           <td>{{ fmtDate(u.lastLoginAt) }}</td>
           <td class="num">{{ u.loginCount }}</td>
           <td class="num">{{ u.downloads }}</td>
+          <td :title="u.appSessions ? `${t('admin.appSessions')}: ${u.appSessions}` : undefined">
+            <template v-if="u.lastAppSeenAt">{{ fmtDate(u.lastAppSeenAt) }}<small v-if="u.appVersion" class="muted"> · v{{ u.appVersion }}</small></template>
+            <span v-else class="muted">—</span>
+          </td>
         </tr>
-        <tr v-if="!data.items.length"><td colspan="6" class="muted">{{ t('admin.noMembers') }}</td></tr>
+        <tr v-if="!data.items.length"><td colspan="7" class="muted">{{ t('admin.noMembers') }}</td></tr>
       </tbody>
     </table>
   </section>

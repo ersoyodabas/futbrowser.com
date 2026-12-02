@@ -35,6 +35,7 @@ onMounted(load);
       <div class="tile"><b>{{ stats.users }}</b><span>{{ t('admin.users') }}</span><small>+{{ stats.usersLast7Days }} {{ t('admin.last7') }}</small></div>
       <div class="tile"><b>{{ stats.downloads }}</b><span>{{ t('admin.downloads') }}</span></div>
       <div class="tile"><b>{{ stats.activeInstalls30Days }}</b><span>{{ t('admin.activeInstalls') }}</span><small>{{ stats.installs }} {{ t('admin.totalInstalls') }}</small></div>
+      <div class="tile"><b>{{ stats.appUsers30Days ?? 0 }}</b><span>{{ t('admin.appUsers') }}</span></div>
       <div class="tile"><b>{{ latestVersion || '—' }}</b><span>{{ t('admin.latest') }}</span></div>
     </section>
 

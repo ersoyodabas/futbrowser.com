@@ -16,7 +16,8 @@ Uygulama ── POST /api/updates/check ─┘ sürüm takibi, zorunlu güncelle
 
 ```bash
 npm install
-npm run dev       # http://localhost:5173
+npm run dev       # http://localhost:5173 (production API: api.futbrowser.cloud)
+npm run dev:local # http://localhost:5173, yerel API'ye bağlanır (http://localhost:5080, bkz. .env.localapi)
 npm run build     # dist/
 ```
 
@@ -28,6 +29,7 @@ npm run build     # dist/
 | `src/composables/useDownload.js` | İmzalı indirme adresini alıp indirmeyi başlatır |
 | `src/composables/useRelease.js` | Son sürüm no, tarih, dosya boyutu |
 | `src/components/GoogleButton.vue` | Google Identity Services butonu |
+| `src/components/AppLogin.vue` | Masaüstü uygulamasının Google girişi (`#/app-login`): üye onaylayınca API'den tek kullanımlık kod alır ve tarayıcıyı uygulamanın yerel adresine (`http://127.0.0.1:<port>/callback`) yönlendirir |
 | `src/components/HeroSection.vue`, `HeroArt.vue` | Vitrin: hareketli SVG sahne (4 hesap paneli: kadro, görev, pazar, ödül) |
 | `src/components/UiIcon.vue` | Özgün SVG ikonlar (EA görseli veya logosu kullanılmaz) |
 | `src/site.css` | Ana sayfanın koyu stadyum teması (yalnızca `.site` içinde) |
@@ -44,7 +46,7 @@ Yönetim paneli yalnızca veritabanında rolü `admin` olan üyelere açılır. 
 1. Uygulama reposunda `package.json` sürümünü yükselt, commit'le, `git tag v0.2.0 && git push origin main v0.2.0`.
 2. **release** workflow'u dosyaları uygulama reposunun Releases bölümüne yükler. `RELEASE_API_KEY` secret'ı tanımlıysa sürümü API'ye de kaydeder.
 3. Sitede `#/admin` → Sürümler. Sürüm burada değilse **Sürüm ekle** ile ekle. Notları yaz.
-4. Zorunlu yapmak için **Zorunlu**'yu işaretle. Daha eski sürümdeki tüm uygulamalar bir sonraki kontrolde (açılışta ya da 6 saat içinde) kilitlenir. Kilit, kullanıcı internete bağlı olmasa da son bilinen bilgiyle devam eder.
+4. Zorunlu yapmak için **Zorunlu**'yu işaretle. Daha eski sürümdeki tüm uygulamalar bir sonraki kontrolde (açılışta, bilgisayar uykudan uyanınca ya da en geç 3 saat içinde) kilitlenir. Kilit, kullanıcı internete bağlı olmasa da son bilinen bilgiyle devam eder.
 
 ## Alan adı (Hostinger, futbrowser.cloud)
 

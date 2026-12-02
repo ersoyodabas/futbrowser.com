@@ -6,6 +6,7 @@
   "description": "futbrowser.com — fut-browser indirme sitesi",
   "scripts": {
     "dev": "vite",
+    "dev:local": "vite --mode localapi",
     "build": "vite build",
     "preview": "vite preview"
   },

@@ -23,7 +23,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll));
     <div class="container nav__inner">
       <a class="brand" href="#top">
         <img :src="`${base}favicon.svg`" alt="" width="32" height="32" />
-        <span>fut-browser</span>
+        <span>FutBrowser</span>
       </a>
       <nav class="nav__links">
         <a href="#features">{{ t('nav.features') }}</a>

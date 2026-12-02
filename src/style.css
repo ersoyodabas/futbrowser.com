@@ -655,3 +655,58 @@ body.is-admin {
     grid-template-columns: 1fr;
   }
 }
+
+/* Masaüstü uygulaması girişi (#/app-login) */
+.app-login {
+  max-width: 440px;
+}
+
+.app-login__user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-align: left;
+}
+
+.app-login__user img,
+.app-login__initial {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.app-login__initial {
+  display: grid;
+  place-items: center;
+  background: #3b5bdb;
+  color: #fff;
+  font-weight: 700;
+}
+
+.app-login__user div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.app-login__user strong,
+.app-login__user small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-login .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.app-login__ok {
+  font-weight: 600;
+  color: #2b8a3e !important;
+}

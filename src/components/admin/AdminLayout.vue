@@ -52,7 +52,7 @@ const pageKey = computed(() => (pages[props.page] ? props.page : 'overview'));
     <aside class="admin-side">
       <a class="admin-side__brand" href="#/admin">
         <img :src="`${base}favicon.svg`" alt="" width="30" height="30" />
-        <span>fut-browser<small>{{ t('admin.panel') }}</small></span>
+        <span>FutBrowser<small>{{ t('admin.panel') }}</small></span>
       </a>
 
       <nav class="admin-side__nav" :aria-label="t('admin.title')">
