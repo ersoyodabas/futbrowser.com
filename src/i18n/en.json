@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "fut-browser · All your accounts in one window",
-    "description": "fut-browser is a free desktop app that opens dozens of independent browser profiles side by side in a single window. Download for macOS and Windows."
+    "title": "fut-browser · Manage all your FC 27 Web App accounts in one window",
+    "description": "Manage your EA SPORTS FC 27 Web App accounts in bulk: one-click sign-in, squad building, SBC solving and the transfer market, all in independent profiles side by side. Free for macOS and Windows."
   },
   "nav": {
     "features": "Features",
@@ -10,55 +10,68 @@
     "faq": "FAQ",
     "language": "Language",
     "admin": "Admin",
-    "backToSite": "Back to site"
+    "backToSite": "Back to site",
+    "how": "How it works"
   },
   "hero": {
-    "eyebrow": "Free for macOS and Windows",
-    "title": "All your accounts,",
-    "titleAccent": "in one window.",
-    "subtitle": "fut-browser opens dozens of independent browser profiles side by side. Each profile has its own session, cookies, passwords and extensions, so there is no more signing out and back in.",
+    "eyebrow": "For the EA SPORTS FC 27 Web App",
+    "title": "All your Web App accounts,",
+    "titleAccent": "on one pitch.",
+    "subtitle": "Open dozens of FC 27 Web App accounts side by side and sign in to each with one click. Build squads, solve challenges and watch the market without ever signing out.",
     "downloadFor": "Download for {os}",
     "download": "Download the app",
     "otherPlatforms": "Other platforms",
     "version": "Version {version}",
     "screenshotAlt": "fut-browser grid view: four independent browser profiles side by side",
-    "freeMembership": "Free membership"
+    "freeMembership": "Free membership",
+    "chips": {
+      "login": "One-click sign-in",
+      "squad": "Squad building",
+      "sbc": "SBC solving",
+      "market": "Transfer market"
+    },
+    "explore": "How it works"
   },
   "features": {
-    "title": "Built for working with many accounts",
-    "subtitle": "Stop juggling browser windows, incognito tabs and Chrome profiles.",
+    "title": "Built for the multi-account FC player",
+    "subtitle": "No more incognito tabs, separate Chrome profiles or endless sign-out and sign-in. Every club at once, in one window.",
+    "kicker": "Features",
     "items": {
-      "profiles": {
-        "title": "Independent profiles",
-        "text": "Up to 100 profiles. Each runs with its own cookies, storage and session, and none affects another."
+      "accounts": {
+        "title": "Bulk account management",
+        "text": "Open up to 100 Web App accounts in separate profiles. Each has its own cookies, session and storage."
+      },
+      "login": {
+        "title": "One-click sign-in",
+        "text": "Save your accounts to a list and fill email and password on the login screen with one click. On the pitch in seconds."
       },
       "grid": {
-        "title": "Grid and gallery views",
-        "text": "Watch every browser live on one screen. Enlarge one, reorder with drag and drop, and resize columns and rows however you like."
+        "title": "Every club on one screen",
+        "text": "Watch all accounts live in grid view. Enlarge one, reorder by drag and drop, resize columns and rows."
+      },
+      "squad": {
+        "title": "Build squads, solve SBCs",
+        "text": "Build squads, complete Squad Building Challenges and track the transfer market on every account at the same time."
+      },
+      "session": {
+        "title": "Session cloning",
+        "text": "Open a new profile with an existing profile's session, no need to sign in to the same account again."
       },
       "groups": {
         "title": "Groups",
-        "text": "Organize profiles into tabbed groups and drag a browser onto another group to move it."
-      },
-      "session": {
-        "title": "Session copying",
-        "text": "Start a new profile with the session of an existing one, without signing in to the same account again."
-      },
-      "passwords": {
-        "title": "Passwords and account list",
-        "text": "Every profile has its own password manager. Save your Web App accounts in a list and fill them in with one click on the sign-in screen."
+        "text": "Group accounts into tabs by club, platform or purpose; drag a browser into another group."
       },
       "extensions": {
         "title": "Chrome extensions",
-        "text": "Install extensions from the Chrome Web Store, roll them out to every profile in one click, or add them to new profiles automatically."
+        "text": "Install extensions from the Chrome Web Store, roll them out to all profiles in one click or auto-install on new ones."
       },
       "resources": {
-        "title": "Live CPU and RAM meter",
-        "text": "See the resource usage of the app and of each browser in real time, and find the heaviest one."
+        "title": "Live CPU and RAM",
+        "text": "See the app's and each account's resource usage in real time and spot the heaviest one instantly."
       },
       "privacy": {
         "title": "Your data stays with you",
-        "text": "No ads or analytics in the app. Your profiles, sessions and passwords are stored only on your computer."
+        "text": "No ads or analytics in the app. Accounts, sessions and passwords are stored only on your computer."
       }
     }
   },
@@ -82,7 +95,8 @@
     "loginFirst": "Sign in to download",
     "preparing": "Preparing…",
     "errorAuth": "Your session has expired. Please sign in again.",
-    "errorFailed": "The file could not be prepared right now. Please try again later."
+    "errorFailed": "The file could not be prepared right now. Please try again later.",
+    "kicker": "Download"
   },
   "install": {
     "title": "Installation",
@@ -108,7 +122,8 @@
       ]
     },
     "copy": "Copy",
-    "copied": "Copied"
+    "copied": "Copied",
+    "kicker": "Install"
   },
   "faq": {
     "title": "Frequently asked questions",
@@ -116,6 +131,10 @@
       {
         "q": "Is fut-browser free?",
         "a": "Yes. Both the app and the membership are free. You only need to sign in with your Google account to download."
+      },
+      {
+        "q": "Which game does it work with? Is my EA account safe?",
+        "a": "fut-browser opens the EA SPORTS FC 27 Web App like a regular browser; it does not modify the game or automate actions. Your sign-in details are stored only on your computer and are never sent anywhere but EA's own site. Following EA's terms of use is your responsibility."
       },
       {
         "q": "Why do I need to sign in with Google?",
@@ -137,11 +156,12 @@
         "q": "Is there a Linux version?",
         "a": "Only macOS and Windows are supported for now."
       }
-    ]
+    ],
+    "kicker": "FAQ"
   },
   "footer": {
     "privacy": "Privacy Policy",
-    "disclaimer": "fut-browser is an independent project. It is not affiliated with or endorsed by Electronic Arts, Google or any other third party. Trademarks mentioned belong to their owners.",
+    "disclaimer": "fut-browser is an independent project and is not affiliated with or endorsed by Electronic Arts, Google or any other third party. EA SPORTS FC is a trademark of Electronic Arts Inc. Visuals are illustrative; all trademarks belong to their owners.",
     "rights": "© {year} fut-browser"
   },
   "auth": {
@@ -188,6 +208,92 @@
     "email": "Email",
     "name": "Name",
     "joined": "Joined",
-    "lastLogin": "Last sign-in"
+    "lastLogin": "Last sign-in",
+    "panel": "Admin",
+    "loading": "Loading…",
+    "viewAll": "View all",
+    "nav": {
+      "overview": "Overview",
+      "users": "Members",
+      "releases": "Releases"
+    },
+    "member": "Member",
+    "role": "Role",
+    "roles": {
+      "member": "Member",
+      "admin": "Admin"
+    },
+    "roleAll": "All roles",
+    "searchPlaceholder": "Search by email or name",
+    "sortBy": "Sort by",
+    "sort": {
+      "joined": "Joined",
+      "lastLogin": "Last sign-in",
+      "logins": "Sign-ins",
+      "email": "Email"
+    },
+    "membersSummary": "{total} members · {admins} admins",
+    "logins": "Sign-ins",
+    "you": "you",
+    "confirmMakeAdmin": "Make {email} an admin? They will get full access to the admin panel.",
+    "confirmRemoveAdmin": "Remove admin rights from {email}?",
+    "noMembers": "No matching members.",
+    "prev": "Previous",
+    "next": "Next",
+    "pageOf": "Page {page} of {pages}"
+  },
+  "stats": {
+    "profiles": {
+      "unit": "",
+      "label": "independent accounts"
+    },
+    "login": {
+      "unit": " click",
+      "label": "to sign in"
+    },
+    "views": {
+      "unit": "",
+      "label": "views: grid and gallery"
+    },
+    "ads": {
+      "unit": "",
+      "label": "ads and tracking"
+    }
+  },
+  "how": {
+    "kicker": "How it works",
+    "title": "On the pitch in three steps",
+    "subtitle": "A few minutes from install to kick-off.",
+    "steps": {
+      "join": {
+        "title": "Join for free",
+        "text": "Sign in with Google and download the macOS or Windows version."
+      },
+      "add": {
+        "title": "Add your accounts",
+        "text": "Create a profile for each Web App account and save it to your account list."
+      },
+      "play": {
+        "title": "Play them all together",
+        "text": "Sign in to every account with one click; build squads, solve SBCs, collect rewards."
+      }
+    }
+  },
+  "art": {
+    "groupA": "Main clubs",
+    "groupB": "Backups",
+    "account": "Account {n}",
+    "squad": "Squad",
+    "rating": "Rating",
+    "chem": "Chem",
+    "sbc": "Challenges",
+    "sbcTitle": "League Master",
+    "req1": "Min. team rating 84",
+    "req2": "Chemistry 25 or more",
+    "req3": "At least 1 TOTW player",
+    "progress": "Progress",
+    "market": "Transfer market",
+    "buy": "Buy",
+    "rewards": "Rewards"
   }
 }

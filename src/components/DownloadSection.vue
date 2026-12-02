@@ -30,11 +30,13 @@ const updated = computed(() => {
   <section class="section section--tint" id="download">
     <div class="container">
       <header class="section__head">
+        <p class="kicker">{{ t('download.kicker') }}</p>
         <h2>{{ t('download.title') }}</h2>
         <p>{{ t('download.subtitle') }}</p>
       </header>
 
-      <div class="signin" v-if="ready && !isLoggedIn">
+      <div class="signin signin--glass" v-if="ready && !isLoggedIn">
+        <div class="signin__badge"><UiIcon name="spark" :size="18" /> {{ t('hero.freeMembership') }}</div>
         <h3>{{ t('auth.title') }}</h3>
         <p>{{ t('auth.text') }}</p>
         <GoogleButton />
@@ -50,11 +52,12 @@ const updated = computed(() => {
         <article
           v-for="os in cards"
           :key="os"
-          class="download"
+          class="download reveal"
           :class="{ 'download--recommended': platform === os }"
         >
           <span class="badge" v-if="platform === os">{{ t('download.recommended') }}</span>
-          <div class="download__icon"><UiIcon :name="os" :size="36" /></div>
+          <span class="download__shine" aria-hidden="true"></span>
+          <div class="download__icon"><UiIcon :name="os" :size="38" /></div>
           <h3>{{ t(`download.${os}.name`) }}</h3>
           <p class="download__detail">{{ t(`download.${os}.detail`) }}</p>
           <p class="download__req">{{ t(`download.${os}.requirement`) }}</p>

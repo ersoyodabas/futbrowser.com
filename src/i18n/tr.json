@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "fut-browser · Tüm hesapların tek pencerede",
-    "description": "fut-browser, birbirinden bağımsız onlarca tarayıcı profilini tek pencerede yan yana açan ücretsiz bir masaüstü uygulamasıdır. macOS ve Windows için indir."
+    "title": "fut-browser · FC 27 Web App hesaplarını tek pencereden yönet",
+    "description": "EA SPORTS FC 27 Web App hesaplarını topluca yönet: tek tıkla giriş, kadro kurma, görev (SBC) çözme ve transfer pazarı, hepsi yan yana açık bağımsız profillerde. macOS ve Windows için ücretsiz."
   },
   "nav": {
     "features": "Özellikler",
@@ -10,55 +10,68 @@
     "faq": "SSS",
     "language": "Dil",
     "admin": "Yönetim",
-    "backToSite": "Siteye dön"
+    "backToSite": "Siteye dön",
+    "how": "Nasıl çalışır"
   },
   "hero": {
-    "eyebrow": "macOS ve Windows için ücretsiz",
-    "title": "Tüm hesapların,",
-    "titleAccent": "tek pencerede.",
-    "subtitle": "fut-browser, birbirinden bağımsız onlarca tarayıcı profilini yan yana açar. Her profilin kendi oturumu, çerezleri, parolaları ve eklentileri vardır; çıkış yapıp tekrar girmeye gerek kalmaz.",
+    "eyebrow": "EA SPORTS FC 27 Web App için",
+    "title": "Tüm Web App hesapların,",
+    "titleAccent": "tek sahada.",
+    "subtitle": "Onlarca FC 27 Web App hesabını yan yana aç, her birine tek tıkla gir. Kadronu kur, görevleri çöz, pazarı takip et; hiçbir hesaptan çıkış yapmana gerek kalmadan.",
     "downloadFor": "{os} için indir",
     "download": "Uygulamayı indir",
     "otherPlatforms": "Diğer platformlar",
     "version": "Sürüm {version}",
     "screenshotAlt": "fut-browser ızgara görünümü: dört bağımsız tarayıcı profili yan yana",
-    "freeMembership": "Ücretsiz üyelik"
+    "freeMembership": "Ücretsiz üyelik",
+    "chips": {
+      "login": "Tek tıkla giriş",
+      "squad": "Kadro kurma",
+      "sbc": "Görev (SBC) çözme",
+      "market": "Transfer pazarı"
+    },
+    "explore": "Nasıl çalışır?"
   },
   "features": {
-    "title": "Çok hesapla çalışmak için tasarlandı",
-    "subtitle": "Birden fazla tarayıcı penceresi, gizli sekme ya da Chrome profili arasında gidip gelmeye son.",
+    "title": "Çok hesaplı FC oyuncusu için tasarlandı",
+    "subtitle": "Gizli sekmeler, ayrı Chrome profilleri ve sürekli çıkış-giriş devri bitti. Bütün kulüplerin aynı anda, tek pencerede.",
+    "kicker": "Özellikler",
     "items": {
-      "profiles": {
-        "title": "Bağımsız profiller",
-        "text": "100'e kadar profil. Her biri ayrı çerez, depolama ve oturumla çalışır; biri diğerini etkilemez."
+      "accounts": {
+        "title": "Toplu hesap yönetimi",
+        "text": "100'e kadar Web App hesabını ayrı profillerde aç. Her birinin çerezi, oturumu ve depolaması tamamen bağımsızdır."
+      },
+      "login": {
+        "title": "Tek tıkla giriş",
+        "text": "Hesaplarını bir listeye kaydet; giriş ekranında e-posta ve parolayı tek tıkla doldur, saniyeler içinde sahaya çık."
       },
       "grid": {
-        "title": "Izgara ve galeri görünümü",
-        "text": "Tüm tarayıcıları tek ekranda canlı izle. Birini büyüt, sürükle-bırak ile sırala, sütun ve satırları dilediğin gibi boyutlandır."
+        "title": "Tüm kulüpler tek ekranda",
+        "text": "Izgara görünümünde bütün hesapları canlı izle. Birini büyüt, sürükle-bırak ile sırala, sütun ve satırları boyutlandır."
       },
-      "groups": {
-        "title": "Gruplar",
-        "text": "Profilleri sekmeler halinde grupla, bir tarayıcıyı sürükleyip başka bir gruba bırak."
+      "squad": {
+        "title": "Kadro kur, görev çöz",
+        "text": "Her hesapta aynı anda kadro kur, Squad Building Challenge görevlerini çöz, transfer pazarını takip et."
       },
       "session": {
         "title": "Oturum kopyalama",
         "text": "Var olan bir profilin oturumuyla yeni profil aç; aynı hesaba yeniden giriş yapmak zorunda kalma."
       },
-      "passwords": {
-        "title": "Parola ve hesap listesi",
-        "text": "Her profilin kendi parola yöneticisi vardır. Web App hesaplarını bir listeye kaydet, giriş ekranında tek tıkla doldur."
+      "groups": {
+        "title": "Gruplar",
+        "text": "Hesaplarını kulüp, platform ya da amaca göre sekmelerde grupla; bir tarayıcıyı sürükleyip başka gruba bırak."
       },
       "extensions": {
         "title": "Chrome eklentileri",
         "text": "Chrome Web Store'dan eklenti kur, tek tıkla tüm profillere yay ya da yeni profillere otomatik kur."
       },
       "resources": {
-        "title": "Canlı CPU ve RAM göstergesi",
-        "text": "Uygulamanın ve her tarayıcının kaynak kullanımını gerçek zamanlı gör, en çok tüketeni bul."
+        "title": "Canlı CPU ve RAM",
+        "text": "Uygulamanın ve her hesabın kaynak kullanımını gerçek zamanlı gör, en çok tüketeni hemen bul."
       },
       "privacy": {
         "title": "Verilerin sende kalır",
-        "text": "Uygulamada reklam ya da analiz yok. Profillerin, oturumların ve parolaların yalnızca senin bilgisayarında saklanır."
+        "text": "Uygulamada reklam ya da analiz yok. Hesapların, oturumların ve parolaların yalnızca senin bilgisayarında saklanır."
       }
     }
   },
@@ -82,7 +95,8 @@
     "loginFirst": "İndirmek için giriş yap",
     "preparing": "Hazırlanıyor…",
     "errorAuth": "Oturumun sona erdi. Lütfen tekrar giriş yap.",
-    "errorFailed": "Dosya şu an hazırlanamadı. Lütfen biraz sonra tekrar dene."
+    "errorFailed": "Dosya şu an hazırlanamadı. Lütfen biraz sonra tekrar dene.",
+    "kicker": "İndir"
   },
   "install": {
     "title": "Kurulum",
@@ -108,7 +122,8 @@
       ]
     },
     "copy": "Kopyala",
-    "copied": "Kopyalandı"
+    "copied": "Kopyalandı",
+    "kicker": "Kurulum"
   },
   "faq": {
     "title": "Sık sorulan sorular",
@@ -116,6 +131,10 @@
       {
         "q": "fut-browser ücretsiz mi?",
         "a": "Evet. Uygulama da üyelik de ücretsizdir. İndirmek için Google hesabınla giriş yapman yeterli."
+      },
+      {
+        "q": "Hangi oyunla çalışır? EA hesabım güvende mi?",
+        "a": "fut-browser, EA SPORTS FC 27 Web App'i normal bir tarayıcı gibi açar; oyuna müdahale etmez, otomatik işlem yapmaz. Giriş bilgilerin yalnızca kendi bilgisayarında saklanır ve EA'nın sitesinden başka hiçbir yere gönderilmez. EA'nın kullanım koşullarına uymak senin sorumluluğundadır."
       },
       {
         "q": "Neden Google ile giriş gerekiyor?",
@@ -137,11 +156,12 @@
         "q": "Linux sürümü var mı?",
         "a": "Şimdilik yalnızca macOS ve Windows destekleniyor."
       }
-    ]
+    ],
+    "kicker": "SSS"
   },
   "footer": {
     "privacy": "Gizlilik Politikası",
-    "disclaimer": "fut-browser bağımsız bir projedir; Electronic Arts, Google veya diğer üçüncü taraflarla bağlantılı değildir ve onlar tarafından onaylanmamıştır. Bahsedilen markalar sahiplerine aittir.",
+    "disclaimer": "fut-browser bağımsız bir projedir; Electronic Arts, Google veya diğer üçüncü taraflarla bağlantılı değildir ve onlar tarafından onaylanmamıştır. EA SPORTS FC, Electronic Arts Inc.'in ticari markasıdır. Görseller temsilidir; bahsedilen markalar sahiplerine aittir.",
     "rights": "© {year} fut-browser"
   },
   "auth": {
@@ -188,6 +208,92 @@
     "email": "E-posta",
     "name": "Ad",
     "joined": "Üyelik",
-    "lastLogin": "Son giriş"
+    "lastLogin": "Son giriş",
+    "panel": "Yönetim",
+    "loading": "Yükleniyor…",
+    "viewAll": "Tümünü gör",
+    "nav": {
+      "overview": "Genel bakış",
+      "users": "Üyeler",
+      "releases": "Sürümler"
+    },
+    "member": "Üye",
+    "role": "Rol",
+    "roles": {
+      "member": "Üye",
+      "admin": "Yönetici"
+    },
+    "roleAll": "Tüm roller",
+    "searchPlaceholder": "E-posta veya ad ara",
+    "sortBy": "Sırala",
+    "sort": {
+      "joined": "Kayıt tarihi",
+      "lastLogin": "Son giriş",
+      "logins": "Giriş sayısı",
+      "email": "E-posta"
+    },
+    "membersSummary": "{total} üye · {admins} yönetici",
+    "logins": "Giriş",
+    "you": "sen",
+    "confirmMakeAdmin": "{email} yönetici yapılsın mı? Yönetim paneline tam erişim kazanır.",
+    "confirmRemoveAdmin": "{email} için yönetici yetkisi kaldırılsın mı?",
+    "noMembers": "Eşleşen üye yok.",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "pageOf": "Sayfa {page} / {pages}"
+  },
+  "stats": {
+    "profiles": {
+      "unit": "",
+      "label": "bağımsız hesap"
+    },
+    "login": {
+      "unit": " tık",
+      "label": "ile giriş"
+    },
+    "views": {
+      "unit": "",
+      "label": "görünüm: ızgara ve galeri"
+    },
+    "ads": {
+      "unit": "",
+      "label": "reklam ve izleme"
+    }
+  },
+  "how": {
+    "kicker": "Nasıl çalışır",
+    "title": "Üç adımda sahadasın",
+    "subtitle": "Kurulumdan ilk maça kadar birkaç dakika.",
+    "steps": {
+      "join": {
+        "title": "Ücretsiz üye ol",
+        "text": "Google hesabınla giriş yap ve macOS ya da Windows sürümünü indir."
+      },
+      "add": {
+        "title": "Hesaplarını ekle",
+        "text": "Her Web App hesabı için bir profil oluştur, hesap listene kaydet."
+      },
+      "play": {
+        "title": "Hepsini birlikte oyna",
+        "text": "Tüm hesaplara tek tıkla gir; kadro kur, görev çöz, ödülleri topla."
+      }
+    }
+  },
+  "art": {
+    "groupA": "Ana kulüpler",
+    "groupB": "Yedekler",
+    "account": "Hesap {n}",
+    "squad": "Kadro",
+    "rating": "Reyting",
+    "chem": "Kimya",
+    "sbc": "Görevler",
+    "sbcTitle": "Lig Ustası",
+    "req1": "Min. takım reytingi 84",
+    "req2": "Kimya 25 ve üzeri",
+    "req3": "En az 1 TOTW oyuncu",
+    "progress": "İlerleme",
+    "market": "Transfer pazarı",
+    "buy": "Al",
+    "rewards": "Ödüller"
   }
 }

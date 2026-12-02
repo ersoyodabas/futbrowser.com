@@ -28,12 +28,16 @@ npm run build     # dist/
 | `src/composables/useDownload.js` | İmzalı indirme adresini alıp indirmeyi başlatır |
 | `src/composables/useRelease.js` | Son sürüm no, tarih, dosya boyutu |
 | `src/components/GoogleButton.vue` | Google Identity Services butonu |
-| `src/components/AdminPanel.vue` | Yönetim paneli (`#/admin`): istatistikler, sürümler, zorunlu güncelleme |
+| `src/components/HeroSection.vue`, `HeroArt.vue` | Vitrin: hareketli SVG sahne (4 hesap paneli: kadro, görev, pazar, ödül) |
+| `src/components/UiIcon.vue` | Özgün SVG ikonlar (EA görseli veya logosu kullanılmaz) |
+| `src/site.css` | Ana sayfanın koyu stadyum teması (yalnızca `.site` içinde) |
+| `src/reveal.js` | Bölümleri ekrana girerken canlandırır (azaltılmış hareket ayarına uyar) |
+| `src/components/admin/` | Yönetim paneli (`#/admin`): sol menü; Genel bakış, Üyeler (`#/admin/users`), Sürümler (`#/admin/releases`) |
 | `src/i18n/tr.json`, `en.json` | Tüm metinler |
 | `public/privacy/index.html` | Gizlilik politikası (kaynağı: uygulama reposundaki `docs/index.html`) |
 | `.github/workflows/pages.yml` | `main`'e her push'ta derler ve Pages'e yayınlar |
 
-Yönetim paneli yalnızca API'deki `Admin__Emails` listesinde olan hesaplara açılır.
+Yönetim paneli yalnızca veritabanında rolü `admin` olan üyelere açılır. API'deki `Admin__Emails` listesindeki e-postalar açılışta ve girişte otomatik olarak `admin` yapılır. Diğer üyeler panelde **Üyeler** sayfasından yönetici yapılabilir. Kendi yetkini kaldıramazsın ve en az bir yönetici kalmak zorundadır.
 
 ## Yeni sürüm ve zorunlu güncelleme
 
