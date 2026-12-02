@@ -27,7 +27,7 @@ const updated = computed(() => {
 </script>
 
 <template>
-  <section class="section section--tint" id="download">
+  <section class="section" id="download">
     <div class="container">
       <header class="section__head">
         <p class="kicker">{{ t('download.kicker') }}</p>
@@ -61,7 +61,7 @@ const updated = computed(() => {
           <h3>{{ t(`download.${os}.name`) }}</h3>
           <p class="download__detail">{{ t(`download.${os}.detail`) }}</p>
           <p class="download__req">{{ t(`download.${os}.requirement`) }}</p>
-          <button type="button" class="btn btn--primary" :disabled="!isLoggedIn || busy === os" @click="download(os)">
+          <button type="button" class="btn btn--action" :disabled="!isLoggedIn || busy === os" @click="download(os)">
             <UiIcon name="download" :size="20" />
             {{ busy === os ? t('download.preparing') : isLoggedIn ? t(`download.${os}.button`) : t('download.loginFirst') }}
           </button>

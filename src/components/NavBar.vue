@@ -39,7 +39,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll));
           <img v-if="user.pictureUrl" :src="user.pictureUrl" alt="" width="30" height="30" referrerpolicy="no-referrer" :title="user.email" />
           <button type="button" class="nav__btn" @click="logout">{{ t('auth.logout') }}</button>
         </div>
-        <a v-else class="nav__btn" href="#download">{{ t('nav.login') }}</a>
+        <a v-else class="btn btn--action nav__login" href="#download">{{ t('nav.login') }}</a>
       </div>
     </div>
   </header>

@@ -12,7 +12,7 @@ const STEPS = [
 </script>
 
 <template>
-  <section class="section section--pitch" id="how">
+  <section class="section" id="how">
     <div class="container">
       <header class="section__head">
         <p class="kicker">{{ t('how.kicker') }}</p>
@@ -21,7 +21,7 @@ const STEPS = [
       </header>
       <div class="how">
         <svg class="how__pass" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
-          <path id="how-path" d="M120 80 C 300 0, 400 0, 500 60 S 760 130, 880 50" fill="none" stroke="#b6f23a" stroke-opacity=".5" stroke-width="3" stroke-dasharray="10 12" class="how__dash" />
+          <path id="how-path" d="M120 80 C 300 0, 400 0, 500 60 S 760 130, 880 50" fill="none" stroke="#b4fcd3" stroke-opacity=".5" stroke-width="3" stroke-dasharray="10 12" class="how__dash" />
           <g class="how__ball">
             <circle r="11" fill="#fff" />
             <path d="M0 -4.4 4.2 -1.4 2.6 3.6h-5.2l-1.6-5z" fill="#10163a" />

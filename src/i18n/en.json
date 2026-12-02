@@ -16,8 +16,8 @@
   },
   "hero": {
     "eyebrow": "For the EA SPORTS FC 27 Web App",
-    "title": "All your Web App accounts,",
-    "titleAccent": "on one pitch.",
+    "title": "All Your WebApp Accounts",
+    "titleAccent": "In 1 Single Browser",
     "subtitle": "Open dozens of FC 27 Web App accounts side by side and sign in to each with one click. Build squads, solve challenges and watch the market without ever signing out.",
     "downloadFor": "Download for {os}",
     "download": "Download the app",
@@ -25,13 +25,7 @@
     "version": "Version {version}",
     "screenshotAlt": "FutBrowser grid view: four independent browser profiles side by side",
     "freeMembership": "Free membership",
-    "chips": {
-      "login": "One-click sign-in",
-      "squad": "Squad building",
-      "sbc": "SBC solving",
-      "market": "Transfer market"
-    },
-    "explore": "How it works"
+    "explore": "Find out more"
   },
   "features": {
     "title": "Built for the multi-account FC player",
@@ -44,7 +38,7 @@
       },
       "login": {
         "title": "One-click sign-in",
-        "text": "Save your accounts to a list and fill email and password on the login screen with one click. On the pitch in seconds."
+        "text": "Save your accounts to a list and fill email and password on the login screen with one click. In the game in seconds."
       },
       "grid": {
         "title": "Every club on one screen",
@@ -267,7 +261,7 @@
   },
   "how": {
     "kicker": "How it works",
-    "title": "On the pitch in three steps",
+    "title": "Ready in three steps",
     "subtitle": "A few minutes from install to kick-off.",
     "steps": {
       "join": {

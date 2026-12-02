@@ -16,8 +16,8 @@
   },
   "hero": {
     "eyebrow": "EA SPORTS FC 27 Web App için",
-    "title": "Tüm Web App hesapların,",
-    "titleAccent": "tek sahada.",
+    "title": "Tüm WebApp Hesaplarınız",
+    "titleAccent": "Tek 1 Tarayıcıda",
     "subtitle": "Onlarca FC 27 Web App hesabını yan yana aç, her birine tek tıkla gir. Kadronu kur, görevleri çöz, pazarı takip et; hiçbir hesaptan çıkış yapmana gerek kalmadan.",
     "downloadFor": "{os} için indir",
     "download": "Uygulamayı indir",
@@ -25,13 +25,7 @@
     "version": "Sürüm {version}",
     "screenshotAlt": "FutBrowser ızgara görünümü: dört bağımsız tarayıcı profili yan yana",
     "freeMembership": "Ücretsiz üyelik",
-    "chips": {
-      "login": "Tek tıkla giriş",
-      "squad": "Kadro kurma",
-      "sbc": "Görev (SBC) çözme",
-      "market": "Transfer pazarı"
-    },
-    "explore": "Nasıl çalışır?"
+    "explore": "Daha fazla bilgi"
   },
   "features": {
     "title": "Çok hesaplı FC oyuncusu için tasarlandı",
@@ -44,7 +38,7 @@
       },
       "login": {
         "title": "Tek tıkla giriş",
-        "text": "Hesaplarını bir listeye kaydet; giriş ekranında e-posta ve parolayı tek tıkla doldur, saniyeler içinde sahaya çık."
+        "text": "Hesaplarını bir listeye kaydet; giriş ekranında e-posta ve parolayı tek tıkla doldur, saniyeler içinde oyuna başla."
       },
       "grid": {
         "title": "Tüm kulüpler tek ekranda",
@@ -267,7 +261,7 @@
   },
   "how": {
     "kicker": "Nasıl çalışır",
-    "title": "Üç adımda sahadasın",
+    "title": "Üç adımda hazırsın",
     "subtitle": "Kurulumdan ilk maça kadar birkaç dakika.",
     "steps": {
       "join": {
