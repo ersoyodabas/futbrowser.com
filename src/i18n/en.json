@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "title": "fut-browser · All your accounts in one window",
+    "description": "fut-browser is a free desktop app that opens dozens of independent browser profiles side by side in a single window. Download for macOS and Windows."
+  },
+  "nav": {
+    "features": "Features",
+    "download": "Download",
+    "install": "Install",
+    "faq": "FAQ",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "Free for macOS and Windows",
+    "title": "All your accounts,",
+    "titleAccent": "in one window.",
+    "subtitle": "fut-browser opens dozens of independent browser profiles side by side. Each profile has its own session, cookies, passwords and extensions, so there is no more signing out and back in.",
+    "downloadFor": "Download for {os}",
+    "download": "Download the app",
+    "otherPlatforms": "Other platforms",
+    "version": "Version {version}",
+    "screenshotAlt": "fut-browser grid view: four independent browser profiles side by side"
+  },
+  "features": {
+    "title": "Built for working with many accounts",
+    "subtitle": "Stop juggling browser windows, incognito tabs and Chrome profiles.",
+    "items": {
+      "profiles": {
+        "title": "Independent profiles",
+        "text": "Up to 100 profiles. Each runs with its own cookies, storage and session, and none affects another."
+      },
+      "grid": {
+        "title": "Grid and gallery views",
+        "text": "Watch every browser live on one screen. Enlarge one, reorder with drag and drop, and resize columns and rows however you like."
+      },
+      "groups": {
+        "title": "Groups",
+        "text": "Organize profiles into tabbed groups and drag a browser onto another group to move it."
+      },
+      "session": {
+        "title": "Session copying",
+        "text": "Start a new profile with the session of an existing one, without signing in to the same account again."
+      },
+      "passwords": {
+        "title": "Passwords and account list",
+        "text": "Every profile has its own password manager. Save your Web App accounts in a list and fill them in with one click on the sign-in screen."
+      },
+      "extensions": {
+        "title": "Chrome extensions",
+        "text": "Install extensions from the Chrome Web Store, roll them out to every profile in one click, or add them to new profiles automatically."
+      },
+      "resources": {
+        "title": "Live CPU and RAM meter",
+        "text": "See the resource usage of the app and of each browser in real time, and find the heaviest one."
+      },
+      "privacy": {
+        "title": "Your data stays with you",
+        "text": "No account, no ads, no analytics or telemetry. Profiles and sessions are stored only on your computer."
+      }
+    }
+  },
+  "download": {
+    "title": "Download fut-browser",
+    "subtitle": "Free. No sign-up required.",
+    "recommended": "Your system",
+    "mac": {
+      "name": "macOS",
+      "detail": "Apple Silicon and Intel (Universal)",
+      "requirement": "macOS 12 Monterey or later",
+      "button": "Download for macOS (.dmg)"
+    },
+    "win": {
+      "name": "Windows",
+      "detail": "x64 and ARM64 in one installer",
+      "requirement": "Windows 10 (1809) or later",
+      "button": "Download for Windows (.exe)"
+    },
+    "allReleases": "All releases and SHA-256 checksums",
+    "updated": "Latest version {version} · {date}"
+  },
+  "install": {
+    "title": "Installation",
+    "subtitle": "fut-browser is not yet signed by Apple or Microsoft, so you may see a security warning the first time you open it. This is normal for any app from an unidentified publisher.",
+    "mac": {
+      "title": "macOS",
+      "steps": [
+        "Open the downloaded .dmg file and drag fut-browser into your Applications folder.",
+        "Open fut-browser. If you see a \"could not be verified\" warning, click Done.",
+        "Go to System Settings → Privacy & Security, scroll down and click \"Open Anyway\" next to fut-browser.",
+        "Open the app again and confirm. You only need to do this the first time."
+      ],
+      "damagedTitle": "Seeing an \"app is damaged\" message?",
+      "damagedText": "Open Terminal, run this command, then open the app again:"
+    },
+    "win": {
+      "title": "Windows",
+      "steps": [
+        "Run the downloaded fut-browser-windows-setup.exe file.",
+        "If a \"Windows protected your PC\" screen appears, click \"More info\".",
+        "Click \"Run anyway\" and complete the setup wizard.",
+        "Open fut-browser from the Start menu or the desktop shortcut."
+      ]
+    },
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Is fut-browser free?",
+        "a": "Yes. The app is free, and you do not need to create an account or sign up."
+      },
+      {
+        "q": "Where is my data stored?",
+        "a": "Your profiles, sessions, settings and saved passwords are stored only on your own computer. fut-browser does not send your personal data to us. See the Privacy Policy for details."
+      },
+      {
+        "q": "Why do I see a security warning?",
+        "a": "The app is not currently signed with paid Apple and Microsoft developer certificates, so the operating system cannot verify the publisher and warns you on first launch. Follow the steps in the Installation section to get past it."
+      },
+      {
+        "q": "How do I update?",
+        "a": "The app does not update itself. When a new version is out, download it from this page and install it over your current installation. Your profiles and settings are kept."
+      },
+      {
+        "q": "Is there a Linux version?",
+        "a": "Only macOS and Windows are supported for now."
+      }
+    ]
+  },
+  "footer": {
+    "privacy": "Privacy Policy",
+    "releases": "Releases",
+    "disclaimer": "fut-browser is an independent project. It is not affiliated with or endorsed by Electronic Arts, Google or any other third party. Trademarks mentioned belong to their owners.",
+    "rights": "© {year} fut-browser"
+  }
+}

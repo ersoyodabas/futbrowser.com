@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "title": "fut-browser · Tüm hesapların tek pencerede",
+    "description": "fut-browser, birbirinden bağımsız onlarca tarayıcı profilini tek pencerede yan yana açan ücretsiz bir masaüstü uygulamasıdır. macOS ve Windows için indir."
+  },
+  "nav": {
+    "features": "Özellikler",
+    "download": "İndir",
+    "install": "Kurulum",
+    "faq": "SSS",
+    "language": "Dil"
+  },
+  "hero": {
+    "eyebrow": "macOS ve Windows için ücretsiz",
+    "title": "Tüm hesapların,",
+    "titleAccent": "tek pencerede.",
+    "subtitle": "fut-browser, birbirinden bağımsız onlarca tarayıcı profilini yan yana açar. Her profilin kendi oturumu, çerezleri, parolaları ve eklentileri vardır; çıkış yapıp tekrar girmeye gerek kalmaz.",
+    "downloadFor": "{os} için indir",
+    "download": "Uygulamayı indir",
+    "otherPlatforms": "Diğer platformlar",
+    "version": "Sürüm {version}",
+    "screenshotAlt": "fut-browser ızgara görünümü: dört bağımsız tarayıcı profili yan yana"
+  },
+  "features": {
+    "title": "Çok hesapla çalışmak için tasarlandı",
+    "subtitle": "Birden fazla tarayıcı penceresi, gizli sekme ya da Chrome profili arasında gidip gelmeye son.",
+    "items": {
+      "profiles": {
+        "title": "Bağımsız profiller",
+        "text": "100'e kadar profil. Her biri ayrı çerez, depolama ve oturumla çalışır; biri diğerini etkilemez."
+      },
+      "grid": {
+        "title": "Izgara ve galeri görünümü",
+        "text": "Tüm tarayıcıları tek ekranda canlı izle. Birini büyüt, sürükle-bırak ile sırala, sütun ve satırları dilediğin gibi boyutlandır."
+      },
+      "groups": {
+        "title": "Gruplar",
+        "text": "Profilleri sekmeler halinde grupla, bir tarayıcıyı sürükleyip başka bir gruba bırak."
+      },
+      "session": {
+        "title": "Oturum kopyalama",
+        "text": "Var olan bir profilin oturumuyla yeni profil aç; aynı hesaba yeniden giriş yapmak zorunda kalma."
+      },
+      "passwords": {
+        "title": "Parola ve hesap listesi",
+        "text": "Her profilin kendi parola yöneticisi vardır. Web App hesaplarını bir listeye kaydet, giriş ekranında tek tıkla doldur."
+      },
+      "extensions": {
+        "title": "Chrome eklentileri",
+        "text": "Chrome Web Store'dan eklenti kur, tek tıkla tüm profillere yay ya da yeni profillere otomatik kur."
+      },
+      "resources": {
+        "title": "Canlı CPU ve RAM göstergesi",
+        "text": "Uygulamanın ve her tarayıcının kaynak kullanımını gerçek zamanlı gör, en çok tüketeni bul."
+      },
+      "privacy": {
+        "title": "Verilerin sende kalır",
+        "text": "Hesap yok, reklam yok, analiz ya da telemetri yok. Profiller ve oturumlar yalnızca senin bilgisayarında saklanır."
+      }
+    }
+  },
+  "download": {
+    "title": "fut-browser'ı indir",
+    "subtitle": "Ücretsiz. Kayıt gerektirmez.",
+    "recommended": "Senin sistemin",
+    "mac": {
+      "name": "macOS",
+      "detail": "Apple Silicon ve Intel (Universal)",
+      "requirement": "macOS 12 Monterey veya üzeri",
+      "button": "macOS için indir (.dmg)"
+    },
+    "win": {
+      "name": "Windows",
+      "detail": "x64 ve ARM64 tek kurulumda",
+      "requirement": "Windows 10 (1809) veya üzeri",
+      "button": "Windows için indir (.exe)"
+    },
+    "allReleases": "Tüm sürümler ve SHA-256 sağlama toplamları",
+    "updated": "Son sürüm {version} · {date}"
+  },
+  "install": {
+    "title": "Kurulum",
+    "subtitle": "fut-browser henüz Apple ve Microsoft tarafından imzalanmadığı için ilk açılışta bir güvenlik uyarısı görebilirsin. Bu, bilinmeyen yayıncılardan gelen tüm uygulamalar için normaldir.",
+    "mac": {
+      "title": "macOS",
+      "steps": [
+        "İndirdiğin .dmg dosyasını aç ve fut-browser'ı Uygulamalar klasörüne sürükle.",
+        "fut-browser'ı aç. \"Doğrulanamadı\" uyarısı çıkarsa Bitti'ye tıkla.",
+        "Sistem Ayarları → Gizlilik ve Güvenlik bölümüne git, aşağı kaydır ve fut-browser için \"Yine de Aç\"a tıkla.",
+        "Uygulamayı tekrar aç ve onayla. Bu adım yalnızca ilk açılışta gerekir."
+      ],
+      "damagedTitle": "\"Uygulama hasarlı\" uyarısı mı aldın?",
+      "damagedText": "Terminal'i aç ve şu komutu çalıştır, ardından uygulamayı tekrar aç:"
+    },
+    "win": {
+      "title": "Windows",
+      "steps": [
+        "İndirdiğin fut-browser-windows-setup.exe dosyasını çalıştır.",
+        "\"Windows bilgisayarınızı korudu\" ekranı çıkarsa \"Ek bilgi\"ye tıkla.",
+        "\"Yine de çalıştır\"a tıkla ve kurulum sihirbazını tamamla.",
+        "fut-browser'ı Başlat menüsünden ya da masaüstü kısayolundan aç."
+      ]
+    },
+    "copy": "Kopyala",
+    "copied": "Kopyalandı"
+  },
+  "faq": {
+    "title": "Sık sorulan sorular",
+    "items": [
+      {
+        "q": "fut-browser ücretsiz mi?",
+        "a": "Evet. Uygulama ücretsizdir; hesap açman ya da kayıt olman gerekmez."
+      },
+      {
+        "q": "Verilerim nerede saklanıyor?",
+        "a": "Profillerin, oturumların, ayarların ve kayıtlı parolaların yalnızca kendi bilgisayarında saklanır. fut-browser kişisel verilerini bize göndermez. Ayrıntılar için Gizlilik Politikası'na bak."
+      },
+      {
+        "q": "Neden güvenlik uyarısı çıkıyor?",
+        "a": "Uygulama şu an ücretli Apple ve Microsoft geliştirici sertifikalarıyla imzalanmıyor. Bu yüzden işletim sistemi yayıncıyı doğrulayamaz ve ilk açılışta uyarır. Kurulum bölümündeki adımlarla uyarıyı geçebilirsin."
+      },
+      {
+        "q": "Nasıl güncellerim?",
+        "a": "Uygulama kendini otomatik güncellemez. Yeni sürüm çıktığında bu sayfadan indirip mevcut kurulumun üzerine kurman yeterli; profillerin ve ayarların korunur."
+      },
+      {
+        "q": "Linux sürümü var mı?",
+        "a": "Şimdilik yalnızca macOS ve Windows destekleniyor."
+      }
+    ]
+  },
+  "footer": {
+    "privacy": "Gizlilik Politikası",
+    "releases": "Sürümler",
+    "disclaimer": "fut-browser bağımsız bir projedir; Electronic Arts, Google veya diğer üçüncü taraflarla bağlantılı değildir ve onlar tarafından onaylanmamıştır. Bahsedilen markalar sahiplerine aittir.",
+    "rights": "© {year} fut-browser"
+  }
+}
